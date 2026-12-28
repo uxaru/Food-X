@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "cv11", "ss01";
+  }
+  :focus-visible {
+    @apply outline-none ring-2 ring-brand-green ring-offset-2 ring-offset-background;
+  }
+}
+
+@layer utilities {
+  /* Today dashboard "Live" indicator — the only animation on that screen. */
+  @keyframes livedot {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.35; }
+  }
+  .livedot {
+    animation: livedot 1.6s ease-in-out infinite;
+  }
+  .safe-bottom {
+    padding-bottom: calc(env(safe-area-inset-bottom) + 1rem);
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+/* Subtle fade-in on page transitions so route swaps don't feel janky.
+ * NOTE: opacity-only on purpose — any `transform` on <main> would make it
+ * the containing block for position:fixed descendants (BottomNav, cart band,
+ * live-order bar), pinning them to the scrolling main instead of the viewport. */
+@keyframes page-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+main {
+  animation: page-fade-in 180ms ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  main {
+    animation: none;
+  }
+}
+
+/* Thermal printer — 58mm roll. Each <article class="bill"> becomes one receipt. */
+@media print {
+  @page {
+    size: 58mm auto;
+    margin: 0;
+  }
+  body {
+    margin: 0;
+    background: white;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .bill {
+    page-break-after: always;
+    padding: 4mm;
+    width: 58mm;
+    box-sizing: border-box;
+    font-family: "Courier New", monospace;
+    font-size: 11px;
+    line-height: 1.35;
+    color: black;
+  }
+  .bill:last-child {
+    page-break-after: auto;
+  }
+}

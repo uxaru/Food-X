@@ -1,0 +1,24 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+.env*.local
+.DS_Store
+*.log
+.vercel
+next-env.d.ts
+tsconfig.tsbuildinfo
+
+# Hostinger deploy build outputs (created locally by `npm run build`)
+hostinger-deploy/
+hostinger-deploy.zip
+
+# Claude Code local state
+.claude/
+
+# Repair-script audit files (contain live customer data)
+revert-*.json
+deleted-order-*.json
+# Payment-term audit output (phone numbers and customer names)
+terms*.json
