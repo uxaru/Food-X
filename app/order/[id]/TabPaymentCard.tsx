@@ -28,7 +28,7 @@ export function TabPaymentCard({
 
       {/* Row 1 — what was added */}
       <div className="mt-3.5 flex items-center gap-2.5 pb-3.5">
-        <Check className="h-4 w-4 shrink-0 text-[#0A5C39]" strokeWidth={3} />
+        <Check className="h-4 w-4 shrink-0 text-[#DC2626]" strokeWidth={3} />
         <div className="text-[15px] leading-[1.35] text-[#141A17]">
           <span className="font-bold">{rupee(amountAdded)}</span> added to your {term} bill
         </div>
@@ -53,7 +53,7 @@ export function TabPaymentCard({
       {/* Primary action */}
       <Link
         href="/bills"
-        className="mt-[18px] flex h-[52px] items-center justify-center gap-2.5 rounded-[14px] bg-[#0A5C39] text-[16px] font-bold tracking-[0.01em] text-white transition hover:bg-[#07452B]"
+        className="mt-[18px] flex h-[52px] items-center justify-center gap-2.5 rounded-[14px] bg-[#DC2626] text-[16px] font-bold tracking-[0.01em] text-white transition hover:bg-[#B91C1C]"
       >
         View &amp; pay bills
         <ArrowRight className="h-[19px] w-[19px]" strokeWidth={2.4} />

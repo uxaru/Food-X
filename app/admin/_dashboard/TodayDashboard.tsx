@@ -41,8 +41,8 @@ const STAGE_DEFS: { key: keyof Stages; name: string; note: string; color: string
   { key: "inKitchen", name: "In the kitchen", note: "being cooked and packed", color: "#141A17" },
   { key: "pickupQueue", name: "Pickup queue", note: "packed", color: "#B4601C", warn: true },
   { key: "withPartner", name: "With a partner", note: "Porter or Dunzo, awaiting drop", color: "#E8A56A" },
-  { key: "withRider", name: "With a rider", note: "assigned to our rider", color: "#0A5C39" },
-  { key: "delivered", name: "Delivered", note: "handed to the customer", color: "#8FC7A6" },
+  { key: "withRider", name: "With a rider", note: "assigned to our rider", color: "#DC2626" },
+  { key: "delivered", name: "Delivered", note: "handed to the customer", color: "#FCA5A5" },
 ];
 
 function clock(iso: string | null): string {
@@ -184,7 +184,7 @@ export function TodayDashboard({
           <div className="mt-[3px] flex items-center gap-2">
             <div className="text-[27px] font-extrabold leading-none tracking-[-0.03em] text-[#141A17]">Live</div>
             {/* The only animation on the screen — it means "this data is live". */}
-            <span className="livedot h-2 w-2 rounded-full bg-[#0A5C39]" />
+            <span className="livedot h-2 w-2 rounded-full bg-[#DC2626]" />
           </div>
 
           {slots.length > 0 && (
@@ -200,7 +200,7 @@ export function TodayDashboard({
                   >
                     <div
                       className="text-[10px] font-extrabold tracking-[0.12em]"
-                      style={{ color: on ? "#8FE3B4" : "#9AA8A1" }}
+                      style={{ color: on ? "#FCA5A5" : "#9AA8A1" }}
                     >
                       {sl.tag}
                     </div>
@@ -230,7 +230,7 @@ export function TodayDashboard({
             <div className="text-[16px] font-bold text-[#141A17]">No live campaigns</div>
             <p className="mt-1.5 text-[13px] leading-[1.45] text-[#7A8A82]">
               Publish one in{" "}
-              <a href="/admin/menu" className="font-bold text-[#0A5C39] underline">
+              <a href="/admin/menu" className="font-bold text-[#DC2626] underline">
                 Campaigns
               </a>{" "}
               so your customers can place orders.
@@ -255,7 +255,7 @@ export function TodayDashboard({
           />
 
           {/* Money — the only dark surface. */}
-          <div className="rounded-[22px] bg-[#0F2A1E] p-5 text-white">
+          <div className="rounded-[22px] bg-[#450A0A] p-5 text-white">
             <div className="flex items-baseline justify-between gap-2.5">
               <div className="text-[11px] font-extrabold tracking-[0.16em] text-white/60">
                 GROSS FOR {campaign.mealTypeLabel.toUpperCase()}
@@ -297,7 +297,7 @@ export function TodayDashboard({
           <div className="rounded-[18px] bg-white p-[18px] shadow-[0_1px_3px_rgba(16,32,24,0.07)]">
             <div className="flex items-baseline justify-between gap-2.5">
               <div className="text-[12px] font-bold tracking-[0.14em] text-[#7A8A82]">FULFILMENT</div>
-              <div className="text-[13px] font-bold text-[#0A5C39]">
+              <div className="text-[13px] font-bold text-[#DC2626]">
                 {total ? Math.round((delivered / total) * 100) : 0}% delivered
               </div>
             </div>
@@ -387,9 +387,9 @@ export function TodayDashboard({
                     onClick={() => setTab(t.key)}
                     className="rounded-full border px-[13px] py-[9px] text-[13px] font-bold"
                     style={{
-                      borderColor: on ? "#0A5C39" : "#E3E8E5",
-                      background: on ? "#F2F8F4" : "#fff",
-                      color: on ? "#0A5C39" : "#7A8A82",
+                      borderColor: on ? "#DC2626" : "#E3E8E5",
+                      background: on ? "#FEF2F2" : "#fff",
+                      color: on ? "#DC2626" : "#7A8A82",
                     }}
                   >
                     {t.label}
@@ -408,7 +408,7 @@ export function TodayDashboard({
                     </div>
                     <div
                       className="text-[11px] font-bold"
-                      style={{ color: out ? "#B4601C" : "#0A5C39" }}
+                      style={{ color: out ? "#B4601C" : "#DC2626" }}
                     >
                       {out ? `${out} stopped` : "all on"}
                     </div>
@@ -444,7 +444,7 @@ export function TodayDashboard({
                         aria-label={`${it.soldOut ? "Restore" : "Stop"} ${it.name}`}
                         onClick={() => toggleDish(it)}
                         className="relative h-7 w-[46px] shrink-0 rounded-full transition-colors duration-200"
-                        style={{ background: it.soldOut ? "#E3E8E5" : "#0A5C39" }}
+                        style={{ background: it.soldOut ? "#E3E8E5" : "#DC2626" }}
                       >
                         <span
                           className="absolute left-[3px] top-[3px] h-[22px] w-[22px] rounded-full bg-white shadow-[0_1px_3px_rgba(16,32,24,0.25)] transition-transform duration-200"
@@ -560,12 +560,12 @@ function StatusRow({
     >
       <span
         className="grid h-8 w-8 shrink-0 place-items-center rounded-[10px]"
-        style={{ background: held ? "#FBEEE4" : "#F2F8F4" }}
+        style={{ background: held ? "#FBEEE4" : "#FEF2F2" }}
       >
         {held ? (
           <AlertTriangle className="h-4 w-4 text-[#B4601C]" strokeWidth={2.4} />
         ) : (
-          <Clock className="h-4 w-4 text-[#0A5C39]" strokeWidth={2.4} />
+          <Clock className="h-4 w-4 text-[#DC2626]" strokeWidth={2.4} />
         )}
       </span>
       <div className="min-w-0 flex-1">
@@ -593,7 +593,7 @@ function StatusRow({
           onClick={held ? onReopen : onClose}
           disabled={busy}
           className="flex h-[38px] shrink-0 items-center rounded-[11px] px-3.5 text-[14px] font-bold text-white disabled:opacity-60"
-          style={{ background: held ? "#0A5C39" : "#141A17" }}
+          style={{ background: held ? "#DC2626" : "#141A17" }}
         >
           {held ? "Reopen" : "Close now"}
         </button>

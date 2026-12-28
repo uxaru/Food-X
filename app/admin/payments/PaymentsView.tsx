@@ -928,17 +928,17 @@ export function PaymentsView({
           <div className="flex-1">
             <div className="flex items-baseline gap-[7px]">
               <span className="text-[19px] font-extrabold tracking-[-0.01em] text-[#141A17]">Food X</span>
-              <span className="text-[13px] font-bold text-[#0A5C39]">Admin</span>
+              <span className="text-[13px] font-bold text-[#DC2626]">Admin</span>
             </div>
             <div className="mt-0.5 text-[11px] font-bold tracking-[0.16em] text-[#7A8A82]">PAYMENTS</div>
           </div>
           <button
             type="button"
             onClick={() => setSheet("export")}
-            className="flex h-[38px] items-center gap-[7px] rounded-[12px] bg-[#F2F8F4] px-[13px] hover:bg-[#E2EFE8]"
+            className="flex h-[38px] items-center gap-[7px] rounded-[12px] bg-[#FEF2F2] px-[13px] hover:bg-[#E2EFE8]"
           >
-            <Download className="h-4 w-4 text-[#0A5C39]" strokeWidth={2.3} />
-            <span className="text-[13px] font-bold text-[#0A5C39]">Export</span>
+            <Download className="h-4 w-4 text-[#DC2626]" strokeWidth={2.3} />
+            <span className="text-[13px] font-bold text-[#DC2626]">Export</span>
           </button>
         </div>
       </div>
@@ -957,7 +957,7 @@ export function PaymentsView({
         </Segmented>
 
         {/* Overview */}
-        <div className="rounded-[22px] bg-[#0F2A1E] px-5 py-[22px] text-white">
+        <div className="rounded-[22px] bg-[#450A0A] px-5 py-[22px] text-white">
           <div className="flex items-baseline justify-between gap-3">
             <div className="text-[11px] font-extrabold tracking-[0.16em] text-white/60">
               {isDrv
@@ -993,7 +993,7 @@ export function PaymentsView({
             <Tile
               label={isDrv ? "CASH COLLECTED" : "COLLECTED"}
               value={rupee(isDrv ? driverCash : collected)}
-              color="#8FE3B4"
+              color="#FCA5A5"
               onClick={() =>
                 openSlice(
                   isDrv
@@ -1038,8 +1038,8 @@ export function PaymentsView({
             aria-label="Date range"
             className="grid h-[46px] w-[46px] shrink-0 place-items-center rounded-[14px] border"
             style={{
-              borderColor: from === ALL_TIME_FROM ? "#E3E8E5" : "#0A5C39",
-              background: from === ALL_TIME_FROM ? "#fff" : "#0A5C39",
+              borderColor: from === ALL_TIME_FROM ? "#E3E8E5" : "#DC2626",
+              background: from === ALL_TIME_FROM ? "#fff" : "#DC2626",
             }}
           >
             <CalendarDays
@@ -1053,7 +1053,7 @@ export function PaymentsView({
             onClick={() => setSheet("filter")}
             aria-label="Filters"
             className="grid h-[46px] w-[46px] shrink-0 place-items-center rounded-[14px] border"
-            style={{ borderColor: activeFilters ? "#0A5C39" : "#E3E8E5", background: activeFilters ? "#0A5C39" : "#fff" }}
+            style={{ borderColor: activeFilters ? "#DC2626" : "#E3E8E5", background: activeFilters ? "#DC2626" : "#fff" }}
           >
             <Filter className="h-[18px] w-[18px]" strokeWidth={2.2} style={{ color: activeFilters ? "#fff" : "#141A17" }} />
           </button>
@@ -1090,8 +1090,8 @@ export function PaymentsView({
                     onClick={() => setDriverStage(c.key)}
                     className="flex shrink-0 items-center gap-1.5 rounded-full border px-3.5 py-[9px] text-[13px] font-bold"
                     style={{
-                      borderColor: on ? "#0A5C39" : "#E3E8E5",
-                      background: on ? "#0A5C39" : "#fff",
+                      borderColor: on ? "#DC2626" : "#E3E8E5",
+                      background: on ? "#DC2626" : "#fff",
                       color: on ? "#fff" : "#54655C",
                     }}
                   >
@@ -1157,9 +1157,9 @@ export function PaymentsView({
                     onClick={() => setCtype(value)}
                     className="flex shrink-0 items-center gap-2 rounded-full border px-3.5 py-[9px] text-[13px] font-bold"
                     style={{
-                      borderColor: on ? "#0A5C39" : "#E3E8E5",
-                      background: on ? "#F2F8F4" : "#fff",
-                      color: on ? "#0A5C39" : "#54655C",
+                      borderColor: on ? "#DC2626" : "#E3E8E5",
+                      background: on ? "#FEF2F2" : "#fff",
+                      color: on ? "#DC2626" : "#54655C",
                     }}
                   >
                     {label}
@@ -1167,7 +1167,7 @@ export function PaymentsView({
                       className="rounded-full px-[7px] py-0.5 text-[12px] font-extrabold"
                       style={{
                         background: on ? "#fff" : "#F4F6F4",
-                        color: on ? "#0A5C39" : "#8A968F",
+                        color: on ? "#DC2626" : "#8A968F",
                       }}
                     >
                       {ctypeCount(typeCounts, value)}
@@ -1277,7 +1277,7 @@ export function PaymentsView({
           <button
             type="button"
             onClick={() => { setCampaign("All"); setMode("All"); }}
-            className="text-[14px] font-bold text-[#0A5C39]"
+            className="text-[14px] font-bold text-[#DC2626]"
           >
             Clear all
           </button>
@@ -1430,8 +1430,8 @@ function Badge({
       className={`shrink-0 rounded-full font-extrabold ${small ? "px-1.5 py-0.5 text-[11px]" : "px-[7px] py-0.5 text-[12px]"}`}
       style={
         amber !== undefined
-          ? { background: amber ? "#FBEEE4" : "#F2F8F4", color: amber ? "#B4601C" : "#0A5C39" }
-          : { background: active ? "#F2F8F4" : "rgba(255,255,255,.55)", color: active ? "#0A5C39" : "#8A968F" }
+          ? { background: amber ? "#FBEEE4" : "#FEF2F2", color: amber ? "#B4601C" : "#DC2626" }
+          : { background: active ? "#FEF2F2" : "rgba(255,255,255,.55)", color: active ? "#DC2626" : "#8A968F" }
       }
     >
       {children}
@@ -1488,8 +1488,8 @@ function FilterGroup({
               onClick={() => onPick(v)}
               className="rounded-full border px-3.5 py-2.5 text-[14px] font-bold"
               style={{
-                borderColor: on ? "#0A5C39" : "#E3E8E5",
-                background: on ? "#0A5C39" : "#fff",
+                borderColor: on ? "#DC2626" : "#E3E8E5",
+                background: on ? "#DC2626" : "#fff",
                 color: on ? "#fff" : "#54655C",
               }}
             >
@@ -1517,7 +1517,7 @@ function CustomerRow({ row, rangeLabel, onOpen }: { row: CustRow; rangeLabel: st
       <button type="button" onClick={onOpen} className="flex w-full items-center gap-3 p-4 text-left">
         <span
           className="grid h-[38px] w-[38px] shrink-0 place-items-center rounded-[12px] text-[15px] font-extrabold"
-          style={{ background: due ? "#FBEEE4" : "#F2F8F4", color: due ? "#B4601C" : "#0A5C39" }}
+          style={{ background: due ? "#FBEEE4" : "#FEF2F2", color: due ? "#B4601C" : "#DC2626" }}
         >
           {row.name.trim()[0]?.toUpperCase() ?? "?"}
         </span>
@@ -1528,7 +1528,7 @@ function CustomerRow({ row, rangeLabel, onOpen }: { row: CustRow; rangeLabel: st
           </span>
         </span>
         <span className="shrink-0 text-right">
-          <span className="block text-[17px] font-extrabold tracking-[-0.01em]" style={{ color: due ? "#B4601C" : "#0A5C39" }}>
+          <span className="block text-[17px] font-extrabold tracking-[-0.01em]" style={{ color: due ? "#B4601C" : "#DC2626" }}>
             {rupee(due ? row.unpaid : row.total)}
           </span>
           {/* Suppressed when due equals total — the gross is secondary. */}
@@ -1537,7 +1537,7 @@ function CustomerRow({ row, rangeLabel, onOpen }: { row: CustRow; rangeLabel: st
           )}
           <span
             className="mt-[3px] block text-[11px] font-extrabold tracking-[0.08em]"
-            style={{ color: due ? "#9AA8A1" : "#0A5C39" }}
+            style={{ color: due ? "#9AA8A1" : "#DC2626" }}
           >
             {!due ? "PAID" : row.unpaidCount > 1 ? `${row.unpaidCount} ORDERS DUE` : `${rupee(row.unpaid)} DUE`}
           </span>
@@ -1551,7 +1551,7 @@ function CustomerRow({ row, rangeLabel, onOpen }: { row: CustRow; rangeLabel: st
               <div className="text-[13px] text-[#54655C]">
                 {name} · {v.count === 1 ? "1 order" : `${v.count} orders`}
               </div>
-              <div className="text-[13px] font-bold" style={{ color: v.unpaid ? "#B4601C" : "#0A5C39" }}>
+              <div className="text-[13px] font-bold" style={{ color: v.unpaid ? "#B4601C" : "#DC2626" }}>
                 {v.unpaid ? `${rupee(v.unpaid)} due` : `${rupee(v.total)} paid`}
               </div>
             </div>
@@ -1582,9 +1582,9 @@ function CampaignCard({
       <button type="button" onClick={onToggle} className="flex w-full items-center gap-3 p-4 text-left">
         <span
           className="grid h-[38px] w-[38px] shrink-0 place-items-center rounded-[12px]"
-          style={{ background: due ? "#FBEEE4" : "#F2F8F4" }}
+          style={{ background: due ? "#FBEEE4" : "#FEF2F2" }}
         >
-          <Package className="h-[17px] w-[17px]" strokeWidth={2.2} style={{ color: due ? "#B4601C" : "#0A5C39" }} />
+          <Package className="h-[17px] w-[17px]" strokeWidth={2.2} style={{ color: due ? "#B4601C" : "#DC2626" }} />
         </span>
         <span className="min-w-0 flex-1">
           <span className="block truncate text-[16px] font-bold leading-[1.3] text-[#141A17]">{card.name}</span>
@@ -1594,10 +1594,10 @@ function CampaignCard({
           </span>
         </span>
         <span className="shrink-0 text-right">
-          <span className="block text-[17px] font-extrabold tracking-[-0.01em]" style={{ color: due ? "#B4601C" : "#0A5C39" }}>
+          <span className="block text-[17px] font-extrabold tracking-[-0.01em]" style={{ color: due ? "#B4601C" : "#DC2626" }}>
             {rupee(due ? card.due : card.total)}
           </span>
-          <span className="mt-[3px] block text-[11px] font-extrabold tracking-[0.08em]" style={{ color: due ? "#9AA8A1" : "#0A5C39" }}>
+          <span className="mt-[3px] block text-[11px] font-extrabold tracking-[0.08em]" style={{ color: due ? "#9AA8A1" : "#DC2626" }}>
             {due ? "DUE" : "ALL PAID"}
           </span>
         </span>
@@ -1624,7 +1624,7 @@ function CampaignCard({
                 {c.count === 1 ? "1 order" : `${c.count} orders`} · {rupee(c.total)}
               </span>
             </span>
-            <span className="shrink-0 text-[14px] font-extrabold" style={{ color: c.due ? "#B4601C" : "#0A5C39" }}>
+            <span className="shrink-0 text-[14px] font-extrabold" style={{ color: c.due ? "#B4601C" : "#DC2626" }}>
               {c.due ? `${rupee(c.due)} due` : "Paid"}
             </span>
             <Chevron />
@@ -1721,7 +1721,7 @@ function CustomerSheet({
   return (
     <div>
       <div className="flex items-start gap-3">
-        <span className="grid h-[46px] w-[46px] shrink-0 place-items-center rounded-[14px] bg-[#F2F8F4] text-[18px] font-extrabold text-[#0A5C39]">
+        <span className="grid h-[46px] w-[46px] shrink-0 place-items-center rounded-[14px] bg-[#FEF2F2] text-[18px] font-extrabold text-[#DC2626]">
           {row.name.trim()[0]?.toUpperCase() ?? "?"}
         </span>
         <div className="min-w-0 flex-1">
@@ -1731,7 +1731,7 @@ function CustomerSheet({
             {orders[0]?.customer_type ?? "Per order"}
           </div>
         </div>
-        <a href={`tel:+91${row.phone}`} aria-label={`Call ${row.name}`} className="grid h-[42px] w-[42px] shrink-0 place-items-center rounded-full bg-[#0A5C39] hover:bg-[#07452B]">
+        <a href={`tel:+91${row.phone}`} aria-label={`Call ${row.name}`} className="grid h-[42px] w-[42px] shrink-0 place-items-center rounded-full bg-[#DC2626] hover:bg-[#B91C1C]">
           <Phone className="h-[18px] w-[18px] text-white" strokeWidth={2.2} />
         </a>
       </div>
@@ -1739,7 +1739,7 @@ function CustomerSheet({
       <div className="mt-[18px] flex gap-3 rounded-[16px] bg-[#F7F9F8] px-[18px] py-[15px]">
         <Figure label="Total" value={rupee(total)} color="#141A17" />
         <div className="w-px bg-[#E7EBE9]" />
-        <Figure label="Unpaid" value={rupee(unpaid)} color={unpaid ? "#B4601C" : "#0A5C39"} />
+        <Figure label="Unpaid" value={rupee(unpaid)} color={unpaid ? "#B4601C" : "#DC2626"} />
         <div className="w-px bg-[#E7EBE9]" />
         <Figure label="Orders" value={String(orders.length)} color="#141A17" />
       </div>
@@ -1764,13 +1764,13 @@ function CustomerSheet({
               className="h-[42px] flex-1 rounded-[12px] border border-[#E3E8E5] bg-white px-3 text-[14px] font-semibold text-[#141A17]"
             />
             {term && (
-              <span className="shrink-0 rounded-full bg-[#F2F8F4] px-2.5 py-1 text-[11px] font-extrabold tracking-[0.06em] text-[#0A5C39]">
+              <span className="shrink-0 rounded-full bg-[#FEF2F2] px-2.5 py-1 text-[11px] font-extrabold tracking-[0.06em] text-[#DC2626]">
                 {term === "Weekly" || term === "Monthly" ? "LAST CLOSED CYCLE" : "PER ORDER"}
               </span>
             )}
           </div>
           <div className="mt-3 flex gap-3 border-t border-[#EEF1EF] pt-3">
-            <Figure label="Will settle" value={rupee(willSettle)} color="#0A5C39" />
+            <Figure label="Will settle" value={rupee(willSettle)} color="#DC2626" />
             <div className="w-px bg-[#E7EBE9]" />
             <Figure
               label="Left on tab"
@@ -1791,7 +1791,7 @@ function CustomerSheet({
         <button
           type="button"
           onClick={onStatement}
-          className="flex h-[50px] flex-1 items-center justify-center gap-2 rounded-[14px] bg-[#0A5C39] text-[15px] font-bold text-white hover:bg-[#07452B]"
+          className="flex h-[50px] flex-1 items-center justify-center gap-2 rounded-[14px] bg-[#DC2626] text-[15px] font-bold text-white hover:bg-[#B91C1C]"
         >
           <WhatsAppGlyph />
           Send statement
@@ -1849,7 +1849,7 @@ function CustomerSheet({
               type="button"
               onClick={() => { setAskMethod(false); onMarkAll("UPI", throughDate); }}
               disabled={busy}
-              className="flex h-[46px] flex-1 items-center justify-center gap-[7px] rounded-[13px] bg-[#0A5C39] text-[14px] font-bold text-white hover:bg-[#07452B] disabled:opacity-60"
+              className="flex h-[46px] flex-1 items-center justify-center gap-[7px] rounded-[13px] bg-[#DC2626] text-[14px] font-bold text-white hover:bg-[#B91C1C] disabled:opacity-60"
             >
               <Check className="h-[15px] w-[15px]" strokeWidth={3} /> All paid — UPI
             </button>
@@ -1857,7 +1857,7 @@ function CustomerSheet({
               type="button"
               onClick={() => { setAskMethod(false); onMarkAll("Cash", throughDate); }}
               disabled={busy}
-              className="flex h-[46px] flex-1 items-center justify-center gap-[7px] rounded-[13px] border border-[#0A5C39] bg-white text-[14px] font-bold text-[#0A5C39] hover:bg-[#F2F8F4] disabled:opacity-60"
+              className="flex h-[46px] flex-1 items-center justify-center gap-[7px] rounded-[13px] border border-[#DC2626] bg-white text-[14px] font-bold text-[#DC2626] hover:bg-[#FEF2F2] disabled:opacity-60"
             >
               <Check className="h-[15px] w-[15px]" strokeWidth={3} /> All paid — Cash
             </button>
@@ -1874,7 +1874,7 @@ function CustomerSheet({
             <div key={name}>
               <div className="flex items-baseline justify-between gap-2.5">
                 <div className="text-[12px] font-bold tracking-[0.14em] text-[#7A8A82]">{name}</div>
-                <div className="text-[13px] font-extrabold" style={{ color: gDue ? "#B4601C" : "#0A5C39" }}>
+                <div className="text-[13px] font-extrabold" style={{ color: gDue ? "#B4601C" : "#DC2626" }}>
                   {gDue ? `${rupee(gDue)} due` : `${rupee(gTotal)} settled`}
                 </div>
               </div>
@@ -1923,9 +1923,9 @@ function CustomerSheet({
                       )}
 
                       {how ? (
-                        <div className="mt-3.5 flex items-center gap-2.5 rounded-[13px] bg-[#F2F8F4] px-3.5 py-3">
-                          <Check className="h-[15px] w-[15px] shrink-0 text-[#0A5C39]" strokeWidth={3.2} />
-                          <div className="flex-1 text-[14px] font-bold text-[#0A5C39]">Paid · {how}</div>
+                        <div className="mt-3.5 flex items-center gap-2.5 rounded-[13px] bg-[#FEF2F2] px-3.5 py-3">
+                          <Check className="h-[15px] w-[15px] shrink-0 text-[#DC2626]" strokeWidth={3.2} />
+                          <div className="flex-1 text-[14px] font-bold text-[#DC2626]">Paid · {how}</div>
                           <button type="button" onClick={() => onMarkPaid(o.id, null)} disabled={busy} className="text-[13px] font-bold text-[#7A8A82]">
                             Undo
                           </button>
@@ -1936,7 +1936,7 @@ function CustomerSheet({
                             type="button"
                             onClick={() => onMarkPaid(o.id, "UPI")}
                             disabled={busy}
-                            className="flex h-[46px] flex-1 items-center justify-center gap-[7px] rounded-[13px] bg-[#0A5C39] text-[14px] font-bold text-white hover:bg-[#07452B] disabled:opacity-60"
+                            className="flex h-[46px] flex-1 items-center justify-center gap-[7px] rounded-[13px] bg-[#DC2626] text-[14px] font-bold text-white hover:bg-[#B91C1C] disabled:opacity-60"
                           >
                             <Check className="h-[15px] w-[15px]" strokeWidth={3} /> Paid — UPI
                           </button>
@@ -1944,7 +1944,7 @@ function CustomerSheet({
                             type="button"
                             onClick={() => onMarkPaid(o.id, "Cash")}
                             disabled={busy}
-                            className="flex h-[46px] flex-1 items-center justify-center gap-[7px] rounded-[13px] border border-[#0A5C39] bg-white text-[14px] font-bold text-[#0A5C39] hover:bg-[#F2F8F4] disabled:opacity-60"
+                            className="flex h-[46px] flex-1 items-center justify-center gap-[7px] rounded-[13px] border border-[#DC2626] bg-white text-[14px] font-bold text-[#DC2626] hover:bg-[#FEF2F2] disabled:opacity-60"
                           >
                             <Check className="h-[15px] w-[15px]" strokeWidth={3} /> Paid — Cash
                           </button>
@@ -2020,7 +2020,7 @@ function InvoiceSheet({ order, paid, onShare }: { order: PaymentOrder; paid: Pay
         </div>
         <div
           className="mt-3.5 rounded-[10px] py-[9px] text-center text-[13px] font-extrabold tracking-[0.08em]"
-          style={{ background: paid ? "#F2F8F4" : "#FBEEE4", color: paid ? "#0A5C39" : "#8F4A12" }}
+          style={{ background: paid ? "#FEF2F2" : "#FBEEE4", color: paid ? "#DC2626" : "#8F4A12" }}
         >
           {paid ? `Paid — ${paid}` : "Payment pending"}
         </div>
@@ -2029,7 +2029,7 @@ function InvoiceSheet({ order, paid, onShare }: { order: PaymentOrder; paid: Pay
         <button type="button" className="flex h-[52px] flex-1 items-center justify-center gap-2 rounded-[15px] border border-[#E3E8E5] bg-white text-[15px] font-bold text-[#141A17] hover:bg-[#F4F6F4]">
           <Download className="h-4 w-4" strokeWidth={2.2} /> Download
         </button>
-        <button type="button" onClick={onShare} className="flex h-[52px] flex-1 items-center justify-center gap-2 rounded-[15px] bg-[#0A5C39] text-[15px] font-bold text-white hover:bg-[#07452B]">
+        <button type="button" onClick={onShare} className="flex h-[52px] flex-1 items-center justify-center gap-2 rounded-[15px] bg-[#DC2626] text-[15px] font-bold text-white hover:bg-[#B91C1C]">
           <WhatsAppGlyph /> Send on WhatsApp
         </button>
       </div>
@@ -2094,7 +2094,7 @@ function ShareSheet({
               type="button"
               onClick={() => setTemplate(t)}
               className="shrink-0 rounded-full border px-3.5 py-[9px] text-[13px] font-bold"
-              style={{ borderColor: on ? "#0A5C39" : "#E3E8E5", background: on ? "#0A5C39" : "#fff", color: on ? "#fff" : "#54655C" }}
+              style={{ borderColor: on ? "#DC2626" : "#E3E8E5", background: on ? "#DC2626" : "#fff", color: on ? "#fff" : "#54655C" }}
             >
               {t}
             </button>
@@ -2102,7 +2102,7 @@ function ShareSheet({
         })}
       </div>
 
-      <div className="mt-3.5 rounded-[18px] rounded-bl-[6px] bg-[#F2F8F4] p-4">
+      <div className="mt-3.5 rounded-[18px] rounded-bl-[6px] bg-[#FEF2F2] p-4">
         <div className="whitespace-pre-line text-[15px] leading-[1.55] text-[#141A17]">{message}</div>
         <div className="mt-2 text-right text-[11px] text-[#7A8A82]">
           {isStatement ? "Statement PDF will be attached" : "Invoice PDF will be attached"}
@@ -2113,7 +2113,7 @@ function ShareSheet({
         href={waHref}
         target="_blank"
         rel="noreferrer"
-        className="mt-[18px] flex h-[54px] w-full items-center justify-center gap-2.5 rounded-[16px] bg-[#0A5C39] text-[16px] font-bold text-white hover:bg-[#07452B]"
+        className="mt-[18px] flex h-[54px] w-full items-center justify-center gap-2.5 rounded-[16px] bg-[#DC2626] text-[16px] font-bold text-white hover:bg-[#B91C1C]"
       >
         <WhatsAppGlyph /> Open WhatsApp
       </a>
@@ -2224,7 +2224,7 @@ function DriverRow({
       <div className="flex items-center gap-3">
         <span
           className="grid h-[38px] w-[38px] shrink-0 place-items-center rounded-[12px] text-[15px] font-extrabold"
-          style={{ background: owes ? "#FBEEE4" : "#F2F8F4", color: owes ? "#B4601C" : "#0A5C39" }}
+          style={{ background: owes ? "#FBEEE4" : "#FEF2F2", color: owes ? "#B4601C" : "#DC2626" }}
         >
           {driver.name.trim()[0]?.toUpperCase() ?? "?"}
         </span>
@@ -2235,17 +2235,17 @@ function DriverRow({
           </span>
         </span>
         <span className="shrink-0 text-right">
-          <span className="block text-[17px] font-extrabold tracking-[-0.01em]" style={{ color: owes ? "#B4601C" : "#0A5C39" }}>
+          <span className="block text-[17px] font-extrabold tracking-[-0.01em]" style={{ color: owes ? "#B4601C" : "#DC2626" }}>
             {rupee(driver.pending)}
           </span>
-          <span className="mt-[3px] block text-[11px] font-extrabold tracking-[0.08em]" style={{ color: owes ? "#9AA8A1" : "#0A5C39" }}>
+          <span className="mt-[3px] block text-[11px] font-extrabold tracking-[0.08em]" style={{ color: owes ? "#9AA8A1" : "#DC2626" }}>
             {owes ? (driver.lastReason ?? "TO RECEIVE").toUpperCase() : "SETTLED"}
           </span>
         </span>
         <Chevron />
       </div>
       <div className="mt-3.5 h-1.5 overflow-hidden rounded-full bg-[#EEF1EF]">
-        <div className="h-full rounded-full transition-[width] duration-300" style={{ width: `${pct}%`, background: owes ? "#B4601C" : "#0A5C39" }} />
+        <div className="h-full rounded-full transition-[width] duration-300" style={{ width: `${pct}%`, background: owes ? "#B4601C" : "#DC2626" }} />
       </div>
       <SettlementStages className="mt-3" stage={stage} counts={progress.days} />
     </button>
@@ -2256,7 +2256,7 @@ function DriverRow({
         type="button"
         onClick={() => onConfirm(progress.confirmable.map((h) => h.id))}
         disabled={confirming}
-        className="mt-3 flex h-[42px] w-full items-center justify-center rounded-[12px] border-2 border-[#0A5C39] text-[14px] font-bold text-[#0A5C39] disabled:opacity-60"
+        className="mt-3 flex h-[42px] w-full items-center justify-center rounded-[12px] border-2 border-[#DC2626] text-[14px] font-bold text-[#DC2626] disabled:opacity-60"
       >
         {confirming
           ? "Confirming…"
@@ -2341,7 +2341,7 @@ function DriverSheet({
   return (
     <div>
       <div className="flex items-start gap-3">
-        <span className="grid h-[46px] w-[46px] shrink-0 place-items-center rounded-[14px] bg-[#F2F8F4] text-[18px] font-extrabold text-[#0A5C39]">
+        <span className="grid h-[46px] w-[46px] shrink-0 place-items-center rounded-[14px] bg-[#FEF2F2] text-[18px] font-extrabold text-[#DC2626]">
           {driver.name.trim()[0]?.toUpperCase() ?? "?"}
         </span>
         <div className="min-w-0 flex-1">
@@ -2350,7 +2350,7 @@ function DriverSheet({
             {driver.phone} · {driver.orders.length} {driver.orders.length === 1 ? "cash order" : "cash orders"}
           </div>
         </div>
-        <a href={`tel:+91${driver.phone}`} aria-label={`Call ${driver.name}`} className="grid h-[42px] w-[42px] shrink-0 place-items-center rounded-full bg-[#0A5C39] hover:bg-[#07452B]">
+        <a href={`tel:+91${driver.phone}`} aria-label={`Call ${driver.name}`} className="grid h-[42px] w-[42px] shrink-0 place-items-center rounded-full bg-[#DC2626] hover:bg-[#B91C1C]">
           <Phone className="h-[18px] w-[18px] text-white" strokeWidth={2.2} />
         </a>
       </div>
@@ -2358,9 +2358,9 @@ function DriverSheet({
       <div className="mt-[18px] flex gap-3 rounded-[16px] bg-[#F7F9F8] px-[18px] py-[15px]">
         <Figure label="Cash collected" value={rupee(driver.cash)} color="#141A17" />
         <div className="w-px bg-[#E7EBE9]" />
-        <Figure label="Handed over" value={rupee(driver.handed)} color="#0A5C39" />
+        <Figure label="Handed over" value={rupee(driver.handed)} color="#DC2626" />
         <div className="w-px bg-[#E7EBE9]" />
-        <Figure label="Pending" value={rupee(driver.pending)} color={driver.pending ? "#B4601C" : "#0A5C39"} />
+        <Figure label="Pending" value={rupee(driver.pending)} color={driver.pending ? "#B4601C" : "#DC2626"} />
       </div>
 
       {driver.pending > 0 && !canRecord && (
@@ -2432,7 +2432,7 @@ function DriverSheet({
             <button
               type="button"
               onClick={() => { setReceive(String(pending)); setReason(null); }}
-              className="mt-3 w-full text-center text-[13px] font-bold text-[#0A5C39]"
+              className="mt-3 w-full text-center text-[13px] font-bold text-[#DC2626]"
             >
               Use full {rupee(driver.pending)}
             </button>
@@ -2452,12 +2452,12 @@ function DriverSheet({
             <div key={h.id} className="flex items-center gap-3 border-b border-[#EEF1EF] py-[13px]">
               <span
                 className="grid h-[30px] w-[30px] shrink-0 place-items-center rounded-full"
-                style={{ background: h.confirmed_at ? "#0A5C39" : "#F2F8F4" }}
+                style={{ background: h.confirmed_at ? "#DC2626" : "#FEF2F2" }}
               >
                 <Check
                   className="h-[15px] w-[15px]"
                   strokeWidth={3.2}
-                  style={{ color: h.confirmed_at ? "#fff" : "#0A5C39" }}
+                  style={{ color: h.confirmed_at ? "#fff" : "#DC2626" }}
                 />
               </span>
               <div className="min-w-0 flex-1">
@@ -2485,7 +2485,7 @@ function DriverSheet({
                 type="button"
                 onClick={confirmReceipts}
                 disabled={confirming}
-                className="mt-3.5 flex h-[48px] w-full items-center justify-center rounded-[14px] border-2 border-[#0A5C39] text-[15px] font-bold text-[#0A5C39] disabled:opacity-60"
+                className="mt-3.5 flex h-[48px] w-full items-center justify-center rounded-[14px] border-2 border-[#DC2626] text-[15px] font-bold text-[#DC2626] disabled:opacity-60"
               >
                 {confirming
                   ? "Confirming…"
@@ -2571,7 +2571,7 @@ function ExportSheet({
       <div className="mt-4 rounded-[16px] bg-[#F7F9F8] px-[18px] py-4">
         <div className="flex items-center justify-between">
           <div className="text-[12px] font-bold tracking-[0.14em] text-[#7A8A82]">FILTERS APPLIED</div>
-          <button type="button" onClick={onChangeFilters} className="text-[13px] font-bold text-[#0A5C39]">Change</button>
+          <button type="button" onClick={onChangeFilters} className="text-[13px] font-bold text-[#DC2626]">Change</button>
         </div>
         <div className="mt-3 flex flex-wrap gap-[7px]">
           {chips.map((c) => (
@@ -2601,7 +2601,7 @@ function ExportSheet({
               disabled={!f.ready}
               onClick={() => setFormat(f.key)}
               className="flex-1 rounded-[14px] border px-2 py-[13px] text-center disabled:opacity-45"
-              style={{ borderColor: on ? "#0A5C39" : "#E3E8E5", background: on ? "#0A5C39" : "#fff" }}
+              style={{ borderColor: on ? "#DC2626" : "#E3E8E5", background: on ? "#DC2626" : "#fff" }}
             >
               <div className="text-[15px] font-bold" style={{ color: on ? "#fff" : "#141A17" }}>{f.key}</div>
               <div className="mt-[3px] text-[11px] font-semibold" style={{ color: on ? "rgba(255,255,255,.75)" : "#7A8A82" }}>{f.sub}</div>
@@ -2625,11 +2625,11 @@ function ExportSheet({
               type="button"
               onClick={() => setIncl((p) => ({ ...p, [i.key]: !p[i.key] }))}
               className="flex items-center gap-3 rounded-[14px] border px-3.5 py-[13px] text-left"
-              style={{ borderColor: on ? "#0A5C39" : "#E7EBE9", background: on ? "#F2F8F4" : "#fff" }}
+              style={{ borderColor: on ? "#DC2626" : "#E7EBE9", background: on ? "#FEF2F2" : "#fff" }}
             >
               <span
                 className="grid h-5 w-5 shrink-0 place-items-center rounded-[6px]"
-                style={{ border: on ? "none" : "2px solid #D5DEDA", background: on ? "#0A5C39" : "#fff" }}
+                style={{ border: on ? "none" : "2px solid #D5DEDA", background: on ? "#DC2626" : "#fff" }}
               >
                 {on && <Check className="h-3 w-3 text-white" strokeWidth={3.6} />}
               </span>
@@ -2716,14 +2716,14 @@ function RevenueTab({
       {/* Card 1 — how the money came in */}
       <RevCard eyebrow="HOW THE MONEY CAME IN" meta={`${rupee(rev.upiIn + rev.cashIn)} in`} metaGreen>
         <div className="mt-3.5 flex h-3 overflow-hidden rounded-full bg-[#EEF1EF]">
-          <div className="transition-[width] duration-300" style={{ width: width(rev.upiIn), background: "#0A5C39" }} />
-          <div className="transition-[width] duration-300" style={{ width: width(rev.cashIn), background: "#8FC7A6" }} />
+          <div className="transition-[width] duration-300" style={{ width: width(rev.upiIn), background: "#DC2626" }} />
+          <div className="transition-[width] duration-300" style={{ width: width(rev.cashIn), background: "#FCA5A5" }} />
           <div className="transition-[width] duration-300" style={{ width: width(rev.dueOut), background: "#E8A56A" }} />
         </div>
         <div className="mt-1.5 flex flex-col">
           {[
-            { label: "Paid by UPI", color: "#0A5C39", amount: rev.upiIn, sub: "straight to the account", slice: { kind: "mode" as const, value: "UPI", title: "Paid by UPI" } },
-            { label: "Paid by cash", color: "#8FC7A6", amount: rev.cashIn, sub: "collected by drivers", slice: { kind: "mode" as const, value: "Cash", title: "Paid by cash" } },
+            { label: "Paid by UPI", color: "#DC2626", amount: rev.upiIn, sub: "straight to the account", slice: { kind: "mode" as const, value: "UPI", title: "Paid by UPI" } },
+            { label: "Paid by cash", color: "#FCA5A5", amount: rev.cashIn, sub: "collected by drivers", slice: { kind: "mode" as const, value: "Cash", title: "Paid by cash" } },
             { label: "Still unpaid", color: "#E8A56A", amount: rev.dueOut, sub: "to collect from customers", slice: { kind: "unpaid" as const, title: "Still unpaid" } },
           ].map((m) => (
             <button
@@ -2775,12 +2775,12 @@ function RevenueTab({
               <div className="mt-3 flex h-2 overflow-hidden rounded-full bg-[#EEF1EF]">
                 <div
                   className="rounded-full transition-[width] duration-300"
-                  style={{ width: `${p.total ? (p.paid / p.total) * 100 : 0}%`, background: "#0A5C39" }}
+                  style={{ width: `${p.total ? (p.paid / p.total) * 100 : 0}%`, background: "#DC2626" }}
                 />
               </div>
               <div className="mt-2.5 flex justify-between gap-2.5">
-                <span className="text-[13px] font-bold text-[#0A5C39]">{rupee(p.paid)} paid</span>
-                <span className="text-[13px] font-bold" style={{ color: p.due ? "#B4601C" : "#0A5C39" }}>
+                <span className="text-[13px] font-bold text-[#DC2626]">{rupee(p.paid)} paid</span>
+                <span className="text-[13px] font-bold" style={{ color: p.due ? "#B4601C" : "#DC2626" }}>
                   {p.due ? `${rupee(p.due)} not paid` : "Fully settled"}
                 </span>
               </div>
@@ -2812,7 +2812,7 @@ function RevenueTab({
               {/* Both widths are a share of the PAGE total, so bar length compares
                   campaigns against each other rather than only internally. */}
               <div className="mt-2.5 flex h-2 overflow-hidden rounded-full bg-[#EEF1EF]">
-                <div className="transition-[width] duration-300" style={{ width: width(c.total - c.due), background: "#0A5C39" }} />
+                <div className="transition-[width] duration-300" style={{ width: width(c.total - c.due), background: "#DC2626" }} />
                 <div className="transition-[width] duration-300" style={{ width: width(c.due), background: "#E8A56A" }} />
               </div>
               {c.due > 0 && <div className="mt-2 text-[12px] font-bold text-[#B4601C]">{rupee(c.due)} still unpaid</div>}
@@ -2835,7 +2835,7 @@ function RevenueTab({
             <button key={c.id} type="button" onClick={() => onCustomer(c.id)} className="flex items-center gap-3 border-b border-[#EEF1EF] py-3 text-left">
               <span
                 className="grid h-[26px] w-[26px] shrink-0 place-items-center rounded-[9px] text-[12px] font-extrabold"
-                style={{ background: i === 0 ? "#0A5C39" : "#F2F8F4", color: i === 0 ? "#fff" : "#0A5C39" }}
+                style={{ background: i === 0 ? "#DC2626" : "#FEF2F2", color: i === 0 ? "#fff" : "#DC2626" }}
               >
                 {i + 1}
               </span>
@@ -2847,7 +2847,7 @@ function RevenueTab({
               </span>
               <span className="shrink-0 text-right">
                 <span className="block text-[16px] font-extrabold tracking-[-0.01em] text-[#141A17]">{rupee(c.total)}</span>
-                <span className="mt-0.5 block text-[11px] font-bold" style={{ color: c.due ? "#B4601C" : "#0A5C39" }}>
+                <span className="mt-0.5 block text-[11px] font-bold" style={{ color: c.due ? "#B4601C" : "#DC2626" }}>
                   {c.due ? `${rupee(c.due)} due` : "Settled"}
                 </span>
               </span>
@@ -2869,7 +2869,7 @@ function RevCard({
     <div className="rounded-[18px] bg-white p-[18px] shadow-[0_1px_3px_rgba(16,32,24,0.07)]">
       <div className="flex items-baseline justify-between gap-2.5">
         <div className="text-[12px] font-bold tracking-[0.14em] text-[#7A8A82]">{eyebrow}</div>
-        <div className={`shrink-0 text-[13px] ${metaGreen ? "font-bold text-[#0A5C39]" : "text-[#7A8A82]"}`}>{meta}</div>
+        <div className={`shrink-0 text-[13px] ${metaGreen ? "font-bold text-[#DC2626]" : "text-[#7A8A82]"}`}>{meta}</div>
       </div>
       {children}
     </div>
@@ -2978,7 +2978,7 @@ function SliceRow({
             <span className="block truncate text-[15px] font-bold text-[#141A17]">{order.customer_name}</span>
             <span
               className="mt-[3px] block text-[11px] font-extrabold tracking-[0.08em]"
-              style={{ color: paid ? "#0A5C39" : "#B4601C" }}
+              style={{ color: paid ? "#DC2626" : "#B4601C" }}
             >
               {paid ? `PAID · ${paid.toUpperCase()}` : "UNPAID"}
             </span>
@@ -2987,9 +2987,9 @@ function SliceRow({
         <a
           href={`tel:+91${order.customer_phone}`}
           aria-label={`Call ${order.customer_name}`}
-          className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-[#F2F8F4] hover:bg-[#E2EFE8]"
+          className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-[#FEF2F2] hover:bg-[#E2EFE8]"
         >
-          <Phone className="h-[15px] w-[15px] text-[#0A5C39]" strokeWidth={2.3} />
+          <Phone className="h-[15px] w-[15px] text-[#DC2626]" strokeWidth={2.3} />
         </a>
         <button type="button" onClick={toggle} className="flex shrink-0 items-center gap-1.5">
           <span className="text-[16px] font-extrabold tracking-[-0.01em] text-[#141A17]">{rupee(order.amount)}</span>
@@ -3026,7 +3026,7 @@ function SliceRow({
             <button
               type="button"
               onClick={onCustomer}
-              className="ml-auto text-[13px] font-bold text-[#0A5C39] hover:underline"
+              className="ml-auto text-[13px] font-bold text-[#DC2626] hover:underline"
             >
               Open customer →
             </button>
@@ -3074,7 +3074,7 @@ function RangeSheet({
     <div>
       <div className="flex items-center justify-between">
         <div className="text-[20px] font-extrabold tracking-[-0.02em] text-[#141A17]">Date range</div>
-        <div className="text-[13px] font-bold text-[#0A5C39]">{rangeLabel}</div>
+        <div className="text-[13px] font-bold text-[#DC2626]">{rangeLabel}</div>
       </div>
       <p className="mt-1.5 text-[14px] text-[#7A8A82]">
         Showing everything by default — an unpaid bill from last week is still owed today.
@@ -3090,8 +3090,8 @@ function RangeSheet({
               href={r.href(today)}
               className="rounded-full border px-3.5 py-2.5 text-[14px] font-bold"
               style={{
-                borderColor: on ? "#0A5C39" : "#E3E8E5",
-                background: on ? "#0A5C39" : "#fff",
+                borderColor: on ? "#DC2626" : "#E3E8E5",
+                background: on ? "#DC2626" : "#fff",
                 color: on ? "#fff" : "#54655C",
               }}
             >
@@ -3145,7 +3145,7 @@ function RangeSheet({
       </a>
       <a
         href={`/admin/payments?from=${ALL_TIME_FROM}`}
-        className="mt-3 block w-full text-center text-[13px] font-bold text-[#0A5C39]"
+        className="mt-3 block w-full text-center text-[13px] font-bold text-[#DC2626]"
       >
         Show all time
       </a>

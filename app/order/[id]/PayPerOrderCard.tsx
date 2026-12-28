@@ -137,13 +137,13 @@ export function PayPerOrderCard({
                   type="button"
                   onClick={() => setChoice(app.id)}
                   className={`flex flex-col items-center rounded-[14px] border px-1 pb-2.5 pt-3 ${
-                    on ? "border-[#0A5C39] bg-[#F2F8F4]" : "border-[#E3E8E5] bg-white"
+                    on ? "border-[#DC2626] bg-[#FEF2F2]" : "border-[#E3E8E5] bg-white"
                   }`}
                 >
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src={app.logo} alt="" className="h-[34px] w-[34px] rounded-[10px] object-contain" />
                   <span
-                    className={`mt-[7px] text-[12px] font-semibold ${on ? "text-[#0A5C39]" : "text-[#54655C]"}`}
+                    className={`mt-[7px] text-[12px] font-semibold ${on ? "text-[#DC2626]" : "text-[#54655C]"}`}
                   >
                     {app.name}
                   </span>
@@ -157,7 +157,7 @@ export function PayPerOrderCard({
             onClick={() => setChoice("any")}
             className={`mt-2.5 flex h-12 w-full items-center justify-center rounded-[14px] border text-[15px] font-semibold ${
               choice === "any"
-                ? "border-[#0A5C39] bg-[#F2F8F4] text-[#0A5C39]"
+                ? "border-[#DC2626] bg-[#FEF2F2] text-[#DC2626]"
                 : "border-[#E3E8E5] bg-white text-[#54655C]"
             }`}
           >
@@ -174,12 +174,12 @@ export function PayPerOrderCard({
             type="button"
             onClick={() => setChoice("cod")}
             className={`flex w-full items-center gap-3 rounded-[14px] border px-4 py-3.5 text-left ${
-              choice === "cod" ? "border-[#0A5C39] bg-[#F2F8F4]" : "border-[#E3E8E5] bg-white"
+              choice === "cod" ? "border-[#DC2626] bg-[#FEF2F2]" : "border-[#E3E8E5] bg-white"
             }`}
           >
             <span
               className={`grid h-[34px] w-[34px] shrink-0 place-items-center rounded-[10px] ${
-                choice === "cod" ? "bg-[#0A5C39] text-white" : "bg-[#F4F6F4] text-[#54655C]"
+                choice === "cod" ? "bg-[#DC2626] text-white" : "bg-[#F4F6F4] text-[#54655C]"
               }`}
             >
               <Banknote className="h-[18px] w-[18px]" />
@@ -192,7 +192,7 @@ export function PayPerOrderCard({
             </span>
             <span
               className={`grid h-5 w-5 shrink-0 place-items-center rounded-full ${
-                choice === "cod" ? "border-[6px] border-[#0A5C39]" : "border-2 border-[#D5DEDA]"
+                choice === "cod" ? "border-[6px] border-[#DC2626]" : "border-2 border-[#D5DEDA]"
               }`}
             />
           </button>
@@ -216,7 +216,7 @@ export function PayPerOrderCard({
           </div>
 
           {status === "verifying" ? (
-            <div className="mt-3.5 flex h-[50px] items-center justify-center gap-2 rounded-[14px] bg-[#F2F8F4] text-[15px] font-bold text-[#0A5C39]">
+            <div className="mt-3.5 flex h-[50px] items-center justify-center gap-2 rounded-[14px] bg-[#FEF2F2] text-[15px] font-bold text-[#DC2626]">
               <Check className="h-4 w-4" strokeWidth={3} /> Sent — we&rsquo;ll confirm shortly
             </div>
           ) : (
@@ -227,11 +227,11 @@ export function PayPerOrderCard({
                 onClick={() => fileRef.current?.click()}
                 className={`mt-3.5 flex h-[50px] w-full items-center justify-center gap-2.5 rounded-[14px] text-[15px] font-bold ${
                   file
-                    ? "border border-[#0A5C39] bg-[#F2F8F4] text-[#0A5C39]"
+                    ? "border border-[#DC2626] bg-[#FEF2F2] text-[#DC2626]"
                     : "border border-dashed border-[#D5DEDA] bg-white text-[#141A17]"
                 }`}
               >
-                <Camera className={`h-[18px] w-[18px] ${file ? "text-[#0A5C39]" : "text-[#54655C]"}`} />
+                <Camera className={`h-[18px] w-[18px] ${file ? "text-[#DC2626]" : "text-[#54655C]"}`} />
                 {file ? "Screenshot attached" : "Upload payment screenshot"}
               </button>
               {preview && (
@@ -246,7 +246,7 @@ export function PayPerOrderCard({
                 maxLength={12}
                 placeholder="Or type the 12-digit UPI reference"
                 aria-label="UPI reference number"
-                className="mt-2.5 h-[50px] w-full rounded-[14px] border border-[#E3E8E5] px-4 text-[15px] text-[#141A17] outline-none focus:border-[#0A5C39]"
+                className="mt-2.5 h-[50px] w-full rounded-[14px] border border-[#E3E8E5] px-4 text-[15px] text-[#141A17] outline-none focus:border-[#DC2626]"
               />
 
               <button
@@ -270,7 +270,7 @@ export function PayPerOrderCard({
           type="button"
           onClick={changeToOnline}
           disabled={busy === "online"}
-          className="mt-3.5 w-full text-center text-[14px] font-bold text-[#0A5C39] disabled:opacity-60"
+          className="mt-3.5 w-full text-center text-[14px] font-bold text-[#DC2626] disabled:opacity-60"
         >
           {busy === "online" ? "Switching…" : "Change to online payment"}
         </button>
@@ -278,7 +278,7 @@ export function PayPerOrderCard({
       {status === "paid" && (
         <a
           href={`/order/${orderId}/invoice`}
-          className="mt-3.5 block text-center text-[14px] font-bold text-[#0A5C39]"
+          className="mt-3.5 block text-center text-[14px] font-bold text-[#DC2626]"
         >
           View receipt
         </a>
@@ -312,25 +312,25 @@ function StatusBlock({
       note: "due for this order",
     },
     verifying: {
-      bg: "bg-[#F2F8F4]",
-      tone: "text-[#0A5C39]",
-      iconWrap: "bg-[#0A5C39]",
+      bg: "bg-[#FEF2F2]",
+      tone: "text-[#DC2626]",
+      iconWrap: "bg-[#DC2626]",
       icon: <Clock className="h-[17px] w-[17px] text-white" strokeWidth={2.5} />,
       title: "CHECKING YOUR PAYMENT",
       note: hasScreenshot ? "· screenshot received" : utr ? `· reference ${utr}` : "· we’ll confirm shortly",
     },
     paid: {
-      bg: "bg-[#F2F8F4]",
-      tone: "text-[#0A5C39]",
-      iconWrap: "bg-[#0A5C39]",
+      bg: "bg-[#FEF2F2]",
+      tone: "text-[#DC2626]",
+      iconWrap: "bg-[#DC2626]",
       icon: <Check className="h-[17px] w-[17px] text-white" strokeWidth={3} />,
       title: "PAID",
       note: "payment received",
     },
     cod: {
-      bg: "bg-[#F2F8F4]",
-      tone: "text-[#0A5C39]",
-      iconWrap: "bg-[#0A5C39]",
+      bg: "bg-[#FEF2F2]",
+      tone: "text-[#DC2626]",
+      iconWrap: "bg-[#DC2626]",
       icon: <Check className="h-[17px] w-[17px] text-white" strokeWidth={3} />,
       title: "CASH ON DELIVERY",
       note: `to hand to ${riderName ?? "the rider"} at your door`,
@@ -378,14 +378,14 @@ function PrimaryCta({
   }
   if (choice === "cod") {
     return (
-      <button type="button" onClick={onCod} disabled={busyCod} className={`${base} bg-[#0A5C39] text-white`}>
+      <button type="button" onClick={onCod} disabled={busyCod} className={`${base} bg-[#DC2626] text-white`}>
         {busyCod ? "Confirming…" : "Confirm cash on delivery"}
       </button>
     );
   }
   const label = choice === "any" ? `Pay ${rupee(amount)} by UPI` : `Pay ${rupee(amount)} with ${appName(choice)}`;
   return (
-    <a href={buildAppUpiUri(choice, upiOpts)} className={`${base} bg-[#0A5C39] text-white`}>
+    <a href={buildAppUpiUri(choice, upiOpts)} className={`${base} bg-[#DC2626] text-white`}>
       {label}
     </a>
   );

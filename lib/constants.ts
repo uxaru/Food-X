@@ -7,12 +7,10 @@ export const DEFAULT_DELIVERY_FEE = 0;
 export const UPI_VPA = process.env.UPI_VPA ?? "foodx@upi";
 export const UPI_NAME = process.env.UPI_NAME ?? "Food X";
 
-// Phone shown on the customer-facing "Bulk orders" banner. Falls back to the
-// first number in ADMIN_PHONES so a single .env entry covers both auth +
-// contact UX. 10 digits, no country code.
-export const CONTACT_PHONE =
-  process.env.CONTACT_PHONE ??
-  (process.env.ADMIN_PHONES ?? "9999999999").split(",")[0].trim();
+// Public phone for the "Bulk orders" banner and "Call kitchen" button. Both are
+// hidden when unset. Never fall back to ADMIN_PHONES: login is phone-only, so
+// publishing an admin number gives visitors admin access.
+export const CONTACT_PHONE = process.env.CONTACT_PHONE ?? "";
 
 // Store location for distance-based delivery fee + Google Maps route origin.
 // Defaults are placeholders — set real values in .env.local / Hostinger.

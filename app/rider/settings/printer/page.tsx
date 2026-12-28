@@ -21,7 +21,7 @@ export default async function RiderPrinterSettingsPage() {
     <div className="space-y-4 px-[18px] py-5">
       <Link
         href="/rider"
-        className="inline-flex items-center gap-1 text-[13px] font-bold text-[#0A5C39]"
+        className="inline-flex items-center gap-1 text-[13px] font-bold text-[#DC2626]"
       >
         <ArrowLeft className="h-4 w-4" /> Back to my day
       </Link>

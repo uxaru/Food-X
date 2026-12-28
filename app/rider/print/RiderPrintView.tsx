@@ -146,7 +146,7 @@ export function RiderPrintView({
       <div className="no-print space-y-3.5 px-[18px] py-5 text-[14px]">
         <Link
           href={`/rider?date=${date}`}
-          className="inline-flex items-center gap-1 text-[13px] font-bold text-[#0A5C39]"
+          className="inline-flex items-center gap-1 text-[13px] font-bold text-[#DC2626]"
         >
           <ArrowLeft className="h-4 w-4" /> Back to my day
         </Link>
@@ -192,7 +192,7 @@ export function RiderPrintView({
                     }}
                     className={`rounded-full px-4 py-2 text-[14px] font-bold disabled:opacity-60 ${
                       active
-                        ? "bg-[#0A5C39] text-white"
+                        ? "bg-[#DC2626] text-white"
                         : "border border-[#D8E0DB] bg-white text-[#141A17]"
                     }`}
                   >
@@ -208,7 +208,7 @@ export function RiderPrintView({
           <div
             className={
               conn === "connected"
-                ? "rounded-[14px] border border-[#B7DEC7] bg-[#F2F8F4] px-4 py-3 text-[#0A5C39]"
+                ? "rounded-[14px] border border-[#B7DEC7] bg-[#FEF2F2] px-4 py-3 text-[#DC2626]"
                 : "rounded-[14px] border border-[#C9DDEE] bg-[#EFF6FC] px-4 py-3 text-[#14506F]"
             }
           >
@@ -278,7 +278,7 @@ export function RiderPrintView({
               type="button"
               onClick={() => print(printList, 1)}
               disabled={busy || printList.length === 0}
-              className="inline-flex items-center gap-2 rounded-[12px] bg-[#0A5C39] px-4 py-2.5 text-[14px] font-bold text-white disabled:opacity-60"
+              className="inline-flex items-center gap-2 rounded-[12px] bg-[#DC2626] px-4 py-2.5 text-[14px] font-bold text-white disabled:opacity-60"
             >
               <Printer className="h-4 w-4" />
               {busy
@@ -343,7 +343,7 @@ export function RiderPrintView({
           <div
             className={
               msg.kind === "ok"
-                ? "rounded-[14px] border border-[#B7DEC7] bg-[#F2F8F4] px-4 py-3 text-[13px] font-semibold text-[#0A5C39]"
+                ? "rounded-[14px] border border-[#B7DEC7] bg-[#FEF2F2] px-4 py-3 text-[13px] font-semibold text-[#DC2626]"
                 : "rounded-[14px] border border-[#EFC0C0] bg-[#FBEDED] px-4 py-3 text-[13px] font-semibold text-[#8A1F1F]"
             }
           >
@@ -378,7 +378,7 @@ export function RiderPrintView({
                   aria-pressed={on}
                   aria-label={`Select bill ${i + 1}${o.order_no ? `, ${o.order_no}` : ""}`}
                   className={`grid h-6 w-6 shrink-0 place-items-center rounded-[7px] border-2 ${
-                    on ? "border-[#0A5C39] bg-[#0A5C39]" : "border-[#C4CDC8] bg-white"
+                    on ? "border-[#DC2626] bg-[#DC2626]" : "border-[#C4CDC8] bg-white"
                   }`}
                 >
                   {on && <Check className="h-4 w-4 text-white" strokeWidth={3} />}

@@ -22,3 +22,4 @@ revert-*.json
 deleted-order-*.json
 # Payment-term audit output (phone numbers and customer names)
 terms*.json
+.env*

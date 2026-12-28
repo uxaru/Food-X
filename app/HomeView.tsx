@@ -117,9 +117,11 @@ export function HomeView({
         </ul>
       )}
 
-      <div className="mt-7">
-        <BulkOrderBanner phone={contactPhone} />
-      </div>
+      {contactPhone && (
+        <div className="mt-7">
+          <BulkOrderBanner phone={contactPhone} />
+        </div>
+      )}
 
       <DeliveryModeSheet
         open={sheetOpen}

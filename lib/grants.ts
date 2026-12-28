@@ -34,7 +34,7 @@ export type AdminGrant = (typeof ADMIN_GRANTS)[number];
  * stale value used to lock the owner out of /admin entirely. This list is the
  * floor: these numbers are full admins regardless of the environment.
  */
-const FULL_ADMIN_PHONES: string[] = ["9999999999"]; // placeholder: replace with the Food X owner's 10-digit number
+const FULL_ADMIN_PHONES: string[] = ["9176602826"]; // Food X owner
 
 export function isFullAdminPhone(phone: string): boolean {
   return FULL_ADMIN_PHONES.includes(phone);

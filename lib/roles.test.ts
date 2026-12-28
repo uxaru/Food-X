@@ -1,7 +1,7 @@
 import { afterEach, describe, expect, it } from "vitest";
 import { resolveAdmin, resolveRole } from "./roles";
 
-const OWNER = "9999999999"; // placeholder super admin in lib/grants.ts
+const OWNER = "9176602826"; // super admin in lib/grants.ts
 
 afterEach(() => {
   delete process.env.ADMIN_PHONES;

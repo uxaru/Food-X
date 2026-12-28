@@ -37,7 +37,7 @@ export default async function ProfilePage() {
       </header>
 
       <section className="px-5 sm:px-8">
-        <div className="rounded-2xl bg-gradient-to-br from-red-50 to-green-50 p-5 ring-1 ring-red-100">
+        <div className="rounded-2xl bg-gradient-to-br from-red-50 to-red-50 p-5 ring-1 ring-red-100">
           <div className="text-[10px] font-bold uppercase tracking-wider text-brand-gold">
             Signed in
           </div>

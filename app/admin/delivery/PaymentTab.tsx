@@ -212,8 +212,8 @@ export function PaymentTab({
             aria-label="Filters"
             className="grid h-[46px] w-[46px] shrink-0 place-items-center rounded-[14px] border"
             style={{
-              borderColor: activeFilters ? "#0A5C39" : "#E3E8E5",
-              background: activeFilters ? "#0A5C39" : "#fff",
+              borderColor: activeFilters ? "#DC2626" : "#E3E8E5",
+              background: activeFilters ? "#DC2626" : "#fff",
             }}
           >
             <Filter
@@ -269,7 +269,7 @@ export function PaymentTab({
               setMode("All");
               setStatus("All");
             }}
-            className="text-[14px] font-bold text-[#0A5C39]"
+            className="text-[14px] font-bold text-[#DC2626]"
           >
             Clear all
           </button>
@@ -350,7 +350,7 @@ function OverviewCard({
   amountOnly?: boolean;
 }) {
   return (
-    <div className="h-full rounded-[22px] bg-[#0F2A1E] px-5 py-[22px] text-white">
+    <div className="h-full rounded-[22px] bg-[#450A0A] px-5 py-[22px] text-white">
       <div className="flex items-baseline justify-between gap-3">
         <div className="text-[11px] font-extrabold tracking-[0.16em] text-white/60">{eyebrow}</div>
         <div className="shrink-0 text-[12px] font-bold text-white/60">{corner}</div>
@@ -368,7 +368,7 @@ function OverviewCard({
         </div>
         <div className="flex-1 rounded-[14px] bg-white/[0.09] px-3.5 py-[13px]">
           <div className="text-[11px] font-bold tracking-[0.1em] text-white/55">HANDED OVER</div>
-          <div className="mt-[5px] text-[20px] font-extrabold tracking-[-0.02em] text-[#8FE3B4]">
+          <div className="mt-[5px] text-[20px] font-extrabold tracking-[-0.02em] text-[#FCA5A5]">
             {rupee(handed)}
           </div>
         </div>
@@ -409,8 +409,8 @@ function FilterGroup({
               onClick={() => onPick(v)}
               className="rounded-full border px-3.5 py-2.5 text-[14px] font-bold"
               style={{
-                borderColor: on ? "#0A5C39" : "#E3E8E5",
-                background: on ? "#0A5C39" : "#fff",
+                borderColor: on ? "#DC2626" : "#E3E8E5",
+                background: on ? "#DC2626" : "#fff",
                 color: on ? "#fff" : "#54655C",
               }}
             >
@@ -541,7 +541,7 @@ function DayStrip({
             // `h-full` keeps it the same height as the day chips beside it now
             // that its content no longer sets that height.
             className="flex h-full w-[58px] flex-col justify-center rounded-[16px] pb-2.5 pt-[11px] text-center"
-            style={{ background: isAllTime ? "#0F2A1E" : "#0A5C39" }}
+            style={{ background: isAllTime ? "#450A0A" : "#DC2626" }}
           >
             <div className="text-[10px] font-extrabold leading-[1.1] tracking-[0.06em] text-white/70">
               LAST
@@ -594,7 +594,7 @@ function DayStrip({
                     d.due > 0
                       ? on ? "#F5B98A" : "#B4601C"
                       : d.got > 0
-                        ? on ? "#8FD3AC" : "#0A5C39"
+                        ? on ? "#8FD3AC" : "#DC2626"
                         : on ? "rgba(255,255,255,.4)" : "#C4CDC8",
                 }}
               >
@@ -671,8 +671,8 @@ function RiderRow({ rider, onOpen }: { rider: RiderSettlement; onOpen: () => voi
         <span
           className="grid h-[38px] w-[38px] shrink-0 place-items-center rounded-[12px] text-[15px] font-extrabold"
           style={{
-            background: owes ? "#FBEEE4" : "#F2F8F4",
-            color: owes ? "#B4601C" : "#0A5C39",
+            background: owes ? "#FBEEE4" : "#FEF2F2",
+            color: owes ? "#B4601C" : "#DC2626",
           }}
         >
           {rider.name.trim()[0]?.toUpperCase() ?? "?"}
@@ -690,13 +690,13 @@ function RiderRow({ rider, onOpen }: { rider: RiderSettlement; onOpen: () => voi
         <span className="shrink-0 text-right">
           <span
             className="block text-[17px] font-extrabold tracking-[-0.01em]"
-            style={{ color: owes ? "#B4601C" : "#0A5C39" }}
+            style={{ color: owes ? "#B4601C" : "#DC2626" }}
           >
             {rupee(amount)}
           </span>
           <span
             className="mt-[3px] block text-[11px] font-extrabold tracking-[0.08em]"
-            style={{ color: owes ? "#9AA8A1" : "#0A5C39" }}
+            style={{ color: owes ? "#9AA8A1" : "#DC2626" }}
           >
             {tag}
           </span>
@@ -720,7 +720,7 @@ function RiderRow({ rider, onOpen }: { rider: RiderSettlement; onOpen: () => voi
           <div className="mt-3.5 h-1.5 overflow-hidden rounded-full bg-[#EEF1EF]">
             <div
               className="h-full rounded-full transition-[width] duration-300"
-              style={{ width: `${pct}%`, background: owes ? "#B4601C" : "#0A5C39" }}
+              style={{ width: `${pct}%`, background: owes ? "#B4601C" : "#DC2626" }}
             />
           </div>
           <SettlementStages
@@ -946,7 +946,7 @@ function RiderSheet({
   return (
     <div>
       <div className="flex items-start gap-3">
-        <span className="grid h-[46px] w-[46px] shrink-0 place-items-center rounded-[14px] bg-[#F2F8F4] text-[18px] font-extrabold text-[#0A5C39]">
+        <span className="grid h-[46px] w-[46px] shrink-0 place-items-center rounded-[14px] bg-[#FEF2F2] text-[18px] font-extrabold text-[#DC2626]">
           {rider.name.trim()[0]?.toUpperCase() ?? "?"}
         </span>
         <div className="min-w-0 flex-1">
@@ -969,7 +969,7 @@ function RiderSheet({
         <a
           href={`tel:+91${rider.phone}`}
           aria-label={`Call ${rider.name}`}
-          className="grid h-[42px] w-[42px] shrink-0 place-items-center rounded-full bg-[#0A5C39] hover:bg-[#07452B]"
+          className="grid h-[42px] w-[42px] shrink-0 place-items-center rounded-full bg-[#DC2626] hover:bg-[#B91C1C]"
         >
           <Phone className="h-[18px] w-[18px] text-white" strokeWidth={2.2} />
         </a>
@@ -987,12 +987,12 @@ function RiderSheet({
           {rupee(rider.cash_collected)} cash · {rupee(rider.upi_collected)} online
         </div>
         <div className="mt-[13px] flex gap-3 border-t border-[#E7EBE9] pt-[13px]">
-          <Figure label="Handed over" value={rupee(rider.handed_over)} color="#0A5C39" />
+          <Figure label="Handed over" value={rupee(rider.handed_over)} color="#DC2626" />
           <div className="w-px bg-[#E7EBE9]" />
           <Figure
             label="Pending"
             value={rupee(rider.pending)}
-            color={rider.pending ? "#B4601C" : "#0A5C39"}
+            color={rider.pending ? "#B4601C" : "#DC2626"}
           />
         </div>
         {rider.cash_collected > 0 && (
@@ -1130,7 +1130,7 @@ function RiderSheet({
                 setReceive(String(Math.round(rider.pending)));
                 setReason(null);
               }}
-              className="mt-3 w-full text-center text-[13px] font-bold text-[#0A5C39]"
+              className="mt-3 w-full text-center text-[13px] font-bold text-[#DC2626]"
             >
               Use full {rupee(rider.pending)}
             </button>
@@ -1158,7 +1158,7 @@ function RiderSheet({
                   <div className="text-[15px] font-bold text-[#141A17]">{longDate(d.date)}</div>
                   <div
                     className="text-[16px] font-extrabold"
-                    style={{ color: d.pending > 0 ? "#B4601C" : "#0A5C39" }}
+                    style={{ color: d.pending > 0 ? "#B4601C" : "#DC2626" }}
                   >
                     {d.pending > 0 ? rupee(d.pending) : "Settled"}
                   </div>
@@ -1183,12 +1183,12 @@ function RiderSheet({
       {/* What is selected, at the top where the list starts — the sticky action
           bar at the bottom is for committing it, not for reading the total off. */}
       {selected.size > 0 && (
-        <div className="mt-4 rounded-[16px] bg-[#F2F8F4] px-[18px] py-[13px]">
+        <div className="mt-4 rounded-[16px] bg-[#FEF2F2] px-[18px] py-[13px]">
           <div className="flex items-baseline justify-between gap-3">
-            <div className="text-[12px] font-bold tracking-[0.1em] text-[#0A5C39]">
+            <div className="text-[12px] font-bold tracking-[0.1em] text-[#DC2626]">
               {selected.size} SELECTED
             </div>
-            <div className="text-[22px] font-extrabold tracking-[-0.02em] text-[#0A5C39]">
+            <div className="text-[22px] font-extrabold tracking-[-0.02em] text-[#DC2626]">
               {rupee(
                 mixedPick
                   ? pickedCashTotal + selectedTotal + pickedUpiTotal
@@ -1212,7 +1212,7 @@ function RiderSheet({
           <button
             type="button"
             onClick={() => setSelected(new Set())}
-            className="text-[12px] font-bold text-[#0A5C39]"
+            className="text-[12px] font-bold text-[#DC2626]"
           >
             Clear selection
           </button>
@@ -1220,7 +1220,7 @@ function RiderSheet({
           <button
             type="button"
             onClick={() => setSelected(new Set(cashStops.map((o) => o.id)))}
-            className="text-[12px] font-bold text-[#0A5C39]"
+            className="text-[12px] font-bold text-[#DC2626]"
           >
             Select all cash · {rupee(cashTotal)}
           </button>
@@ -1228,7 +1228,7 @@ function RiderSheet({
           <button
             type="button"
             onClick={() => setSelected(new Set(settleable.map((o) => o.id)))}
-            className="text-[12px] font-bold text-[#0A5C39]"
+            className="text-[12px] font-bold text-[#DC2626]"
           >
             Select {settleable.length} unpaid
           </button>
@@ -1236,7 +1236,7 @@ function RiderSheet({
           <button
             type="button"
             onClick={() => setSelected(new Set(upiToVerify.map((o) => o.id)))}
-            className="text-[12px] font-bold text-[#0A5C39]"
+            className="text-[12px] font-bold text-[#DC2626]"
           >
             Select {upiToVerify.length} to verify
           </button>
@@ -1430,8 +1430,8 @@ function RiderSheet({
           </div>
           {rider.receipts.map((h) => (
             <div key={h.id} className="flex items-center gap-3 border-b border-[#EEF1EF] py-[13px]">
-              <span className="grid h-[30px] w-[30px] shrink-0 place-items-center rounded-full bg-[#F2F8F4]">
-                <Check className="h-[15px] w-[15px] text-[#0A5C39]" strokeWidth={3.2} />
+              <span className="grid h-[30px] w-[30px] shrink-0 place-items-center rounded-full bg-[#FEF2F2]">
+                <Check className="h-[15px] w-[15px] text-[#DC2626]" strokeWidth={3.2} />
               </span>
               <div className="min-w-0 flex-1">
                 <div className="text-[15px] font-bold text-[#141A17]">{rupee(h.amount)}</div>
@@ -1483,8 +1483,8 @@ function StopCard({
               aria-hidden="true"
               className="grid h-[18px] w-[18px] shrink-0 place-items-center rounded-[6px] border-2"
               style={{
-                borderColor: selected ? "#0A5C39" : "#C4CDC8",
-                background: selected ? "#0A5C39" : "#fff",
+                borderColor: selected ? "#DC2626" : "#C4CDC8",
+                background: selected ? "#DC2626" : "#fff",
               }}
             >
               {selected && <Check className="h-3 w-3 text-white" strokeWidth={3.5} />}
@@ -1529,8 +1529,8 @@ function StopCard({
       aria-pressed={selected}
       className="w-full rounded-[14px] border p-3.5 text-left transition-colors"
       style={{
-        borderColor: selected ? "#0A5C39" : "#E7EBE9",
-        background: selected ? "#F2F8F4" : "#fff",
+        borderColor: selected ? "#DC2626" : "#E7EBE9",
+        background: selected ? "#FEF2F2" : "#fff",
       }}
     >
       {body}
@@ -1652,8 +1652,8 @@ function stopMeta(o: SettlementOrder): {
         }
       : {
           label: "Delivered · UPI",
-          bg: "#F2F8F4",
-          fg: "#0A5C39",
+          bg: "#FEF2F2",
+          fg: "#DC2626",
           amount: o.upi,
           note: "online",
           strong: false,
@@ -1664,7 +1664,7 @@ function stopMeta(o: SettlementOrder): {
       // Name the arrangement rather than the fact of one — "Monthly" says when
       // the money is due, which is the thing the manager needs to know.
       label: o.tab_term === "weekly" ? "Delivered · Weekly" : "Delivered · Monthly",
-      bg: "#F2F8F4",
+      bg: "#FEF2F2",
       fg: "#54655C",
       amount: o.amount,
       note: o.tab_term === "weekly" ? "weekly bill" : "monthly bill",

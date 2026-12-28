@@ -83,7 +83,7 @@ export function DeliveryManager({
             <span className="text-[19px] font-extrabold tracking-[-0.01em] text-[#141A17]">
               Food X
             </span>
-            <span className="text-[13px] font-bold text-[#0A5C39]">Delivery manager</span>
+            <span className="text-[13px] font-bold text-[#DC2626]">Delivery manager</span>
           </div>
           <div className="mt-0.5 text-[11px] font-bold uppercase tracking-[0.16em] text-[#7A8A82]">
             {headerLine(tab === "payment" ? day.date : board?.date ?? day.date, board?.selectedMenu)}
@@ -121,8 +121,8 @@ export function DeliveryManager({
               <span
                 className="rounded-full px-[7px] py-0.5 text-[12px] font-extrabold"
                 style={{
-                  background: due > 0 ? "#FBEEE4" : "#F2F8F4",
-                  color: due > 0 ? "#B4601C" : "#0A5C39",
+                  background: due > 0 ? "#FBEEE4" : "#FEF2F2",
+                  color: due > 0 ? "#B4601C" : "#DC2626",
                 }}
               >
                 {rupee(due)}
@@ -152,7 +152,7 @@ export function DeliveryManager({
             <div className="text-[16px] font-bold text-[#141A17]">No live campaigns</div>
             <p className="mt-1.5 text-[13px] leading-[1.45] text-[#7A8A82]">
               Publish one in{" "}
-              <a href="/admin/menu" className="font-bold text-[#0A5C39] underline">
+              <a href="/admin/menu" className="font-bold text-[#DC2626] underline">
                 Campaigns
               </a>{" "}
               so customers can place orders.
@@ -178,6 +178,6 @@ function headerLine(iso: string, menu: MenuOption | null | undefined): string {
  *  which would clash with this screen's standalone styling. */
 function TabSpinner() {
   return (
-    <span className="inline-block h-3.5 w-3.5 shrink-0 animate-spin rounded-full border-2 border-[#7A8A82]/30 border-t-[#0A5C39]" />
+    <span className="inline-block h-3.5 w-3.5 shrink-0 animate-spin rounded-full border-2 border-[#7A8A82]/30 border-t-[#DC2626]" />
   );
 }

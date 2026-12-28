@@ -105,11 +105,11 @@ function stopMode(s: RiderStop): Mode {
 
 const TAG: Record<Mode, { text: string; color: string }> = {
   cash: { text: "COLLECT CASH", color: "#B4601C" },
-  upi: { text: "COLLECT UPI", color: "#0A5C39" },
+  upi: { text: "COLLECT UPI", color: "#DC2626" },
   weekly: { text: "WEEKLY BILL", color: "#7A8A82" },
   monthly: { text: "MONTHLY BILL", color: "#7A8A82" },
-  prepaid: { text: "PREPAID", color: "#0A5C39" },
-  collected: { text: "COLLECTED", color: "#0A5C39" },
+  prepaid: { text: "PREPAID", color: "#DC2626" },
+  collected: { text: "COLLECTED", color: "#DC2626" },
   settled: { text: "SETTLED", color: "#7A8A82" },
 };
 
@@ -266,7 +266,7 @@ export function RiderView({ date, today, available, stops, festivalStops, totals
       <div className="sticky top-0 z-20 flex items-center gap-3 border-b border-[#EEF1EF] bg-white px-5 py-3">
         <div className="min-w-0 flex-1">
           <div className="text-[18px] font-extrabold leading-tight tracking-[-0.01em] text-[#141A17]">Food X</div>
-          <div className="mt-0.5 text-[11px] font-bold uppercase tracking-[0.16em] text-[#0A5C39]">Rider</div>
+          <div className="mt-0.5 text-[11px] font-bold uppercase tracking-[0.16em] text-[#DC2626]">Rider</div>
         </div>
         {/* One button for the whole pill — the toggle is drawn with spans, never a
             nested <button>, which would be invalid HTML and break hydration. */}
@@ -278,16 +278,16 @@ export function RiderView({ date, today, available, stops, festivalStops, totals
           onClick={toggleAvailability}
           disabled={busy}
           className={`flex shrink-0 select-none items-center gap-2 rounded-full py-[6px] pl-3 pr-1.5 disabled:opacity-60 ${
-            available ? "border border-[#0A5C39] bg-[#F2F8F4]" : "border border-[#E3E8E5] bg-white"
+            available ? "border border-[#DC2626] bg-[#FEF2F2]" : "border border-[#E3E8E5] bg-white"
           }`}
         >
-          <span className={`text-[13px] font-bold ${available ? "text-[#0A5C39]" : "text-[#7A8A82]"}`}>
+          <span className={`text-[13px] font-bold ${available ? "text-[#DC2626]" : "text-[#7A8A82]"}`}>
             {available ? "Available" : "Off duty"}
           </span>
           <span
             aria-hidden="true"
             className={`inline-flex h-5 w-9 shrink-0 items-center rounded-full transition-colors ${
-              available ? "bg-[#0A5C39]" : "bg-[#C4CDC8]"
+              available ? "bg-[#DC2626]" : "bg-[#C4CDC8]"
             }`}
           >
             <span
@@ -333,12 +333,12 @@ export function RiderView({ date, today, available, stops, festivalStops, totals
                 <span className="text-[18px] font-semibold text-[#7A8A82]">of {total} done</span>
               </div>
             </div>
-            <div className="rounded-full bg-[#F2F8F4] px-3 py-[7px] text-[13px] font-bold text-[#0A5C39]">
+            <div className="rounded-full bg-[#FEF2F2] px-3 py-[7px] text-[13px] font-bold text-[#DC2626]">
               {totals.pending} left
             </div>
           </div>
           <div className="mt-4 h-2 overflow-hidden rounded-full bg-[#EEF1EF]">
-            <div className="h-full rounded-full bg-[#0A5C39] transition-[width] duration-300" style={{ width: `${pct}%` }} />
+            <div className="h-full rounded-full bg-[#DC2626] transition-[width] duration-300" style={{ width: `${pct}%` }} />
           </div>
           <div className="mt-5 flex gap-3">
             <div className="flex-1">
@@ -348,7 +348,7 @@ export function RiderView({ date, today, available, stops, festivalStops, totals
             <div className="w-px bg-[#EEF1EF]" />
             <div className="flex-1">
               <div className="text-[13px] text-[#7A8A82]">Cash in hand</div>
-              <div className="mt-1 text-[22px] font-extrabold tracking-[-0.02em] text-[#0A5C39]">{rupee(cashInHand)}</div>
+              <div className="mt-1 text-[22px] font-extrabold tracking-[-0.02em] text-[#DC2626]">{rupee(cashInHand)}</div>
             </div>
           </div>
           {cashInHand > 0 && (
@@ -444,7 +444,7 @@ export function RiderView({ date, today, available, stops, festivalStops, totals
               enterKeyHint="search"
               aria-label="Search stops by name, bill number or phone"
               placeholder="Name, bill no or phone"
-              className="h-[52px] w-full rounded-[16px] border border-[#E7EBE9] bg-white pl-[46px] pr-11 text-[15px] text-[#141A17] outline-none placeholder:text-[#9AA8A1] focus:border-[#0A5C39] [&::-webkit-search-cancel-button]:appearance-none"
+              className="h-[52px] w-full rounded-[16px] border border-[#E7EBE9] bg-white pl-[46px] pr-11 text-[15px] text-[#141A17] outline-none placeholder:text-[#9AA8A1] focus:border-[#DC2626] [&::-webkit-search-cancel-button]:appearance-none"
             />
             {query && (
               <button
@@ -645,7 +645,7 @@ function FestivalSheet({ stops, onOpen }: { stops: RiderStop[]; onOpen: (id: str
               {rows.map((s) => (
                 <div
                   key={s.id}
-                  className={`rounded-[20px] ${selecting && picked.has(s.id) ? "ring-2 ring-[#0A5C39]" : ""}`}
+                  className={`rounded-[20px] ${selecting && picked.has(s.id) ? "ring-2 ring-[#DC2626]" : ""}`}
                 >
                   <StopCard
                     stop={s}
@@ -746,7 +746,7 @@ function DayStrip({ today, selected }: { today: string; selected: string }) {
                 on ? "border border-[#141A17] bg-[#141A17]" : "border border-[#EEF1EF] bg-white"
               }`}
             >
-              <div className={`text-[10px] font-extrabold tracking-[0.1em] ${on ? "text-white/75" : d.isToday ? "text-[#0A5C39]" : "text-[#9AA8A1]"}`}>
+              <div className={`text-[10px] font-extrabold tracking-[0.1em] ${on ? "text-white/75" : d.isToday ? "text-[#DC2626]" : "text-[#9AA8A1]"}`}>
                 {d.isToday ? "TODAY" : d.dow}
               </div>
               <div className={`mt-1.5 text-[21px] font-extrabold tracking-[-0.02em] ${on ? "text-white" : "text-[#141A17]"}`}>
@@ -782,7 +782,7 @@ function StopCard({ stop, seq, onOpen }: { stop: RiderStop; seq: number; onOpen:
         : `DONE · ${tag.text}`;
   // Outstanding money keeps its own colour whether or not the food arrived —
   // that is the part still needing action.
-  const statusColor = canceled ? "#7A8A82" : isDone && settled ? "#0A5C39" : tag.color;
+  const statusColor = canceled ? "#7A8A82" : isDone && settled ? "#DC2626" : tag.color;
   // Only fade a stop that needs nothing further. A delivered order with an
   // outstanding tab still matters, so it stays at full contrast.
   const faded = canceled || (isDone && settled);
@@ -796,7 +796,7 @@ function StopCard({ stop, seq, onOpen }: { stop: RiderStop; seq: number; onOpen:
       <div className="flex items-center gap-3">
         <span
           className="grid h-8 w-8 shrink-0 place-items-center rounded-full text-[14px] font-extrabold"
-          style={{ background: isDone ? "#0A5C39" : "#F2F8F4", color: isDone ? "#fff" : "#0A5C39" }}
+          style={{ background: isDone ? "#DC2626" : "#FEF2F2", color: isDone ? "#fff" : "#DC2626" }}
         >
           {isDone ? "✓" : seq}
         </span>
@@ -912,8 +912,8 @@ function ConfirmDialog({
         aria-modal="true"
         className="relative w-full max-w-[340px] rounded-[24px] bg-white px-6 pb-6 pt-7 text-center shadow-[0_16px_50px_rgba(16,32,24,0.3)]"
       >
-        <span className="mx-auto grid h-[52px] w-[52px] place-items-center rounded-full bg-[#F2F8F4]">
-          <Check className="h-6 w-6 text-[#0A5C39]" strokeWidth={3} />
+        <span className="mx-auto grid h-[52px] w-[52px] place-items-center rounded-full bg-[#FEF2F2]">
+          <Check className="h-6 w-6 text-[#DC2626]" strokeWidth={3} />
         </span>
         <div className="mt-4 text-[21px] font-extrabold leading-tight tracking-[-0.02em] text-[#141A17]">
           {title}
@@ -977,11 +977,11 @@ function DetailSheet({
         </div>
         {/* A pickup has no address to drive to. */}
         {stop.delivery_method !== "pickup" && (
-          <a href={mapsUrl} target="_blank" rel="noreferrer" className="grid h-[46px] w-[46px] shrink-0 place-items-center rounded-full bg-[#F2F8F4]">
-            <MapPin className="h-[21px] w-[21px] text-[#0A5C39]" strokeWidth={2.1} />
+          <a href={mapsUrl} target="_blank" rel="noreferrer" className="grid h-[46px] w-[46px] shrink-0 place-items-center rounded-full bg-[#FEF2F2]">
+            <MapPin className="h-[21px] w-[21px] text-[#DC2626]" strokeWidth={2.1} />
           </a>
         )}
-        <a href={`tel:${stop.customer.phone}`} className="grid h-[46px] w-[46px] shrink-0 place-items-center rounded-full bg-[#0A5C39]">
+        <a href={`tel:${stop.customer.phone}`} className="grid h-[46px] w-[46px] shrink-0 place-items-center rounded-full bg-[#DC2626]">
           <Phone className="h-5 w-5 text-white" strokeWidth={2.2} />
         </a>
       </div>
@@ -996,7 +996,7 @@ function DetailSheet({
         <div className="text-[12px] font-bold uppercase tracking-[0.16em] text-[#7A8A82]">Items</div>
         {stop.items.map((it, i) => (
           <div key={i} className="flex items-baseline gap-3">
-            <div className="min-w-[26px] shrink-0 text-[16px] font-extrabold text-[#0A5C39]">{it.quantity}×</div>
+            <div className="min-w-[26px] shrink-0 text-[16px] font-extrabold text-[#DC2626]">{it.quantity}×</div>
             <div className="flex-1 text-[16px] leading-snug text-[#141A17]">{it.label}</div>
           </div>
         ))}
@@ -1008,13 +1008,13 @@ function DetailSheet({
       </div>
 
       {isDone ? (
-        <div className="mt-[18px] rounded-[16px] bg-[#F2F8F4] px-[18px] py-4">
+        <div className="mt-[18px] rounded-[16px] bg-[#FEF2F2] px-[18px] py-4">
           <div className="flex items-center gap-3">
-            <span className="grid h-[34px] w-[34px] shrink-0 place-items-center rounded-full bg-[#0A5C39]">
+            <span className="grid h-[34px] w-[34px] shrink-0 place-items-center rounded-full bg-[#DC2626]">
               <Check className="h-[18px] w-[18px] text-white" strokeWidth={3.2} />
             </span>
             <div>
-              <div className="text-[16px] font-bold text-[#0A5C39]">Delivered</div>
+              <div className="text-[16px] font-bold text-[#DC2626]">Delivered</div>
               <div className="mt-0.5 text-[13px] text-[#54655C]">{settlement(stop)}</div>
             </div>
           </div>
@@ -1076,7 +1076,7 @@ function SlideToDeliver({ busy, onCommit }: { busy: boolean; onCommit: () => voi
         </div>
         <div
           onPointerDown={onDown}
-          className="absolute left-1 top-1 grid h-[54px] w-[54px] cursor-grab place-items-center rounded-[14px] bg-[#0A5C39] [touch-action:none]"
+          className="absolute left-1 top-1 grid h-[54px] w-[54px] cursor-grab place-items-center rounded-[14px] bg-[#DC2626] [touch-action:none]"
           style={{ transform: `translateX(${x}px)`, transition: dragging ? "none" : "transform .25s ease" }}
         >
           <ArrowRight className="h-[22px] w-[22px] text-white" strokeWidth={2.6} />
@@ -1141,7 +1141,7 @@ function PaySheet({ stop, upiAccounts, onDone }: { stop: RiderStop; upiAccounts:
   return (
     <div>
       <div className="flex justify-center">
-        <div className="inline-flex items-center gap-2 rounded-full bg-[#F2F8F4] px-3.5 py-[7px] text-[13px] font-bold text-[#0A5C39]">
+        <div className="inline-flex items-center gap-2 rounded-full bg-[#FEF2F2] px-3.5 py-[7px] text-[13px] font-bold text-[#DC2626]">
           <Check className="h-3.5 w-3.5" strokeWidth={3.4} /> Delivered to {stop.customer.name ?? "customer"}
         </div>
       </div>
@@ -1217,7 +1217,7 @@ function UpiPane({
               type="button"
               onClick={() => setIdx(i)}
               className={`flex-1 rounded-[12px] border px-1.5 py-2.5 text-[13px] font-bold ${
-                i === idx ? "border-[#0A5C39] bg-[#F2F8F4] text-[#0A5C39]" : "border-[#E3E8E5] bg-white text-[#7A8A82]"
+                i === idx ? "border-[#DC2626] bg-[#FEF2F2] text-[#DC2626]" : "border-[#E3E8E5] bg-white text-[#7A8A82]"
               }`}
             >
               {a.label}
@@ -1347,7 +1347,7 @@ function HandoverSheet({ cashInHand, onDone }: { cashInHand: number; onDone: () 
       </div>
       <div className="mt-[18px] rounded-[16px] bg-[#F7F9F8] px-[18px] py-4 text-center">
         <div className="text-[13px] text-[#7A8A82]">Cash in hand</div>
-        <div className="mt-1 text-[40px] font-extrabold tracking-[-0.04em] text-[#0A5C39]">{rupee(cashInHand)}</div>
+        <div className="mt-1 text-[40px] font-extrabold tracking-[-0.04em] text-[#DC2626]">{rupee(cashInHand)}</div>
       </div>
       {error && <p className="mt-3 text-center text-[13px] text-[#B4601C]">{error}</p>}
       <button
@@ -1370,7 +1370,7 @@ function HandoffTag({ stop }: { stop: RiderStop }) {
   return (
     <span
       className="inline-block shrink-0 rounded-[6px] px-1.5 py-[1px] align-[1px] text-[10px] font-extrabold uppercase tracking-[0.08em]"
-      style={{ background: pickup ? "#F2F8F4" : "#EAF2FB", color: pickup ? "#0A5C39" : "#1D4F86" }}
+      style={{ background: pickup ? "#FEF2F2" : "#EAF2FB", color: pickup ? "#DC2626" : "#1D4F86" }}
     >
       {pickup ? "Pickup" : "Partner"}
     </span>

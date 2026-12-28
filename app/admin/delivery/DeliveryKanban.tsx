@@ -50,15 +50,15 @@ function orderTag(o: OrderRow): { text: string; color: string } {
     s === "cod" || s === "received"
       ? { text: "COLLECT CASH", color: "#B4601C" }
       : s === "pending"
-        ? { text: "COLLECT UPI", color: "#0A5C39" }
+        ? { text: "COLLECT UPI", color: "#DC2626" }
         : s === "weekly"
           ? { text: "WEEKLY BILL", color: "#7A8A82" }
           : s === "monthly"
             ? { text: "MONTHLY BILL", color: "#7A8A82" }
-            : { text: "PAID", color: "#0A5C39" };
+            : { text: "PAID", color: "#DC2626" };
   if (o.delivery_status !== "delivered") return money;
   // Delivered and genuinely settled — one green tag says everything.
-  if (s === "paid" || s === "handover") return { text: "DELIVERED", color: "#0A5C39" };
+  if (s === "paid" || s === "handover") return { text: "DELIVERED", color: "#DC2626" };
   // Delivered but money still outstanding: the balance keeps the card's colour,
   // because that is the part still needing action.
   return { text: `DELIVERED · ${money.text}`, color: money.color };
@@ -280,7 +280,7 @@ export function DeliveryKanban({
       </div>
 
       {msg && (
-        <div className="mx-[18px] mt-3 rounded-[14px] bg-[#F2F8F4] px-4 py-2.5 text-[13px] font-semibold text-[#0A5C39]">
+        <div className="mx-[18px] mt-3 rounded-[14px] bg-[#FEF2F2] px-4 py-2.5 text-[13px] font-semibold text-[#DC2626]">
           {msg}
         </div>
       )}
@@ -427,7 +427,7 @@ export function DeliveryKanban({
                   on ? "bg-white hover:bg-[#F4F6F4]" : "bg-[#F7F9F8]"
                 }`}
               >
-                <span className="grid h-[34px] w-[34px] shrink-0 place-items-center rounded-[11px] bg-[#F2F8F4] text-[14px] font-extrabold text-[#0A5C39]">
+                <span className="grid h-[34px] w-[34px] shrink-0 place-items-center rounded-[11px] bg-[#FEF2F2] text-[14px] font-extrabold text-[#DC2626]">
                   {r.name.trim()[0]?.toUpperCase() ?? "?"}
                 </span>
                 <span className="flex-1">
@@ -442,7 +442,7 @@ export function DeliveryKanban({
                 </span>
                 <span
                   className="text-[13px] font-extrabold tracking-[0.04em]"
-                  style={{ color: on ? "#0A5C39" : "#9AA8A1" }}
+                  style={{ color: on ? "#DC2626" : "#9AA8A1" }}
                 >
                   Assign
                 </span>
@@ -458,7 +458,7 @@ export function DeliveryKanban({
           <div className="text-[20px] font-extrabold tracking-[-0.02em] text-[#141A17]">
             Riders for this menu
           </div>
-          <a href="/admin/riders" className="text-[14px] font-bold text-[#0A5C39] hover:underline">
+          <a href="/admin/riders" className="text-[14px] font-bold text-[#DC2626] hover:underline">
             Manage roster →
           </a>
         </div>
@@ -486,14 +486,14 @@ export function DeliveryKanban({
                 >
                   <span
                     className="text-[13px] font-bold"
-                    style={{ color: on ? "#0A5C39" : "#9AA8A1" }}
+                    style={{ color: on ? "#DC2626" : "#9AA8A1" }}
                   >
                     {on ? "Available" : "Off"}
                   </span>
                   <span
                     aria-hidden="true"
                     className="relative inline-block h-[22px] w-[38px] shrink-0 rounded-full transition-colors duration-200"
-                    style={{ background: on ? "#0A5C39" : "#D5DEDA" }}
+                    style={{ background: on ? "#DC2626" : "#D5DEDA" }}
                   >
                     <span
                       className="absolute left-0.5 top-0.5 inline-block h-[18px] w-[18px] rounded-full bg-white transition-transform duration-200"
@@ -507,7 +507,7 @@ export function DeliveryKanban({
           {list.length === 0 && (
             <div className="py-6 text-center text-[13px] text-[#9AA8A1]">
               No riders yet —{" "}
-              <a href="/admin/riders" className="font-bold text-[#0A5C39] hover:underline">
+              <a href="/admin/riders" className="font-bold text-[#DC2626] hover:underline">
                 add some
               </a>
               .
@@ -571,8 +571,8 @@ function Column({
       ref={setNodeRef}
       className="flex w-[278px] shrink-0 flex-col overflow-hidden rounded-[18px] bg-white shadow-[0_1px_3px_rgba(16,32,24,0.07)] transition"
       style={{
-        border: `1px solid ${isOver ? "#0A5C39" : amber ? "#F0DCC4" : "#EEF1EF"}`,
-        boxShadow: isOver ? "0 0 0 3px rgba(10,92,57,0.14)" : undefined,
+        border: `1px solid ${isOver ? "#DC2626" : amber ? "#F0DCC4" : "#EEF1EF"}`,
+        boxShadow: isOver ? "0 0 0 3px rgba(220,38,38,0.14)" : undefined,
       }}
     >
       <header
@@ -595,7 +595,7 @@ function Column({
               <button
                 type="button"
                 onClick={() => onSelectMany(orders.map((o) => o.id), !allSelected)}
-                className="rounded-[8px] border border-[#E3E8E5] bg-white px-2 py-[3px] text-[11px] font-bold text-[#7A8A82] hover:border-[#0A5C39] hover:text-[#0A5C39]"
+                className="rounded-[8px] border border-[#E3E8E5] bg-white px-2 py-[3px] text-[11px] font-bold text-[#7A8A82] hover:border-[#DC2626] hover:text-[#DC2626]"
               >
                 {allSelected ? "Clear" : "Select all"}
               </button>
@@ -677,8 +677,8 @@ function OrderCard({
       style={{
         transform: CSS.Translate.toString(transform),
         opacity: isDragging ? 0.4 : isDelivered ? 0.6 : 1,
-        border: `1px solid ${selected ? "#0A5C39" : "#E7EBE9"}`,
-        background: selected ? "#F2F8F4" : "#fff",
+        border: `1px solid ${selected ? "#DC2626" : "#E7EBE9"}`,
+        background: selected ? "#FEF2F2" : "#fff",
       }}
       {...attributes}
       {...listeners}
@@ -698,7 +698,7 @@ function OrderCard({
           className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-[6px]"
           style={{
             border: selected ? "none" : "2px solid #D5DEDA",
-            background: selected ? "#0A5C39" : "#fff",
+            background: selected ? "#DC2626" : "#fff",
           }}
         >
           {selected && <Check className="h-3 w-3 text-white" strokeWidth={3.6} />}

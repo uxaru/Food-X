@@ -353,12 +353,14 @@ export default async function OrderDetailPage({
 
         {/* Actions */}
         <div className="flex gap-3">
-          <a
-            href={`tel:${CONTACT_PHONE}`}
-            className="flex h-[52px] flex-1 items-center justify-center gap-2 rounded-2xl border border-neutral-200 bg-white text-[15px] font-semibold text-neutral-900 transition hover:bg-neutral-50"
-          >
-            <Phone className="h-4 w-4 text-red-700" strokeWidth={2.2} /> Call kitchen
-          </a>
+          {CONTACT_PHONE && (
+            <a
+              href={`tel:${CONTACT_PHONE}`}
+              className="flex h-[52px] flex-1 items-center justify-center gap-2 rounded-2xl border border-neutral-200 bg-white text-[15px] font-semibold text-neutral-900 transition hover:bg-neutral-50"
+            >
+              <Phone className="h-4 w-4 text-red-700" strokeWidth={2.2} /> Call kitchen
+            </a>
+          )}
           <Link
             href={`/order/${order.id}/invoice`}
             className="flex h-[52px] flex-1 items-center justify-center gap-2 rounded-2xl border border-neutral-200 bg-white text-[15px] font-semibold text-neutral-900 transition hover:bg-neutral-50"
