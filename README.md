@@ -9,7 +9,7 @@ Stack: Next.js (App Router), Supabase (Postgres), Tailwind.
 2. Optional demo data: run `supabase/seed.sql` (fake dishes, riders, customers, a campaign and orders).
 3. In Storage, create a bucket named `payment-screenshots`.
 4. Copy `.env.example` to `.env.local` and fill in the Supabase URL/keys, `SESSION_SECRET`, UPI and store details.
-5. Set the super admin phone in `lib/grants.ts` (`FULL_ADMIN_PHONES`) or `ADMIN_PHONES` in the environment.
+5. Set the admin phone number(s) in `ADMIN_PHONES` in the environment. Login is phone-only, so keep them out of the code.
 6. `npm install && npm run dev`
 
 ## Scripts

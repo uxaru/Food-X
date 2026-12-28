@@ -27,14 +27,11 @@ export const ADMIN_GRANTS = [
 export type AdminGrant = (typeof ADMIN_GRANTS)[number];
 
 /**
- * Full admins ("super admins") baked into the build. `ADMIN_PHONES` in the
- * server environment is still honoured and is the place to add people without
- * a deploy — but that env var lives only in the Hostinger Node app's settings
- * (it is not in git and the deploy workflow never ships it), so a wiped or
- * stale value used to lock the owner out of /admin entirely. This list is the
- * floor: these numbers are full admins regardless of the environment.
+ * Full admins baked into the build. Deliberately empty: the repo is public and
+ * login is phone-only, so admin numbers live in the server's `ADMIN_PHONES`
+ * environment variable. If that is unset, nobody has full admin access.
  */
-const FULL_ADMIN_PHONES: string[] = ["9176602826"]; // Food X owner
+const FULL_ADMIN_PHONES: string[] = [];
 
 export function isFullAdminPhone(phone: string): boolean {
   return FULL_ADMIN_PHONES.includes(phone);

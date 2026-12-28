@@ -1,7 +1,7 @@
 import { afterEach, describe, expect, it } from "vitest";
 import { resolveAdmin, resolveRole } from "./roles";
 
-const OWNER = "9176602826"; // super admin in lib/grants.ts
+const OWNER = "9000000001"; // made-up number
 
 afterEach(() => {
   delete process.env.ADMIN_PHONES;
@@ -9,26 +9,19 @@ afterEach(() => {
 });
 
 describe("resolveRole", () => {
-  it("keeps the owner a full admin when ADMIN_PHONES is missing", () => {
-    // The Hostinger env is set by hand and is not in git — losing it must not
-    // lock the owner out of /admin.
+  it("makes numbers in ADMIN_PHONES full admins", () => {
+    process.env.ADMIN_PHONES = OWNER;
     expect(resolveRole(OWNER)).toBe("admin");
     expect(resolveAdmin(OWNER)).toMatchObject({ isAdmin: true, isFullAdmin: true });
   });
 
-  it("keeps the owner a full admin when ADMIN_PHONES lists someone else", () => {
-    process.env.ADMIN_PHONES = "9000000001";
-    expect(resolveRole(OWNER)).toBe("admin");
-    expect(resolveAdmin(OWNER).isFullAdmin).toBe(true);
-  });
-
-  it("still honours ADMIN_PHONES for numbers added without a deploy", () => {
-    process.env.ADMIN_PHONES = "9000000001";
-    expect(resolveRole("9000000001")).toBe("admin");
-    expect(resolveAdmin("9000000001").isFullAdmin).toBe(true);
+  it("gives nobody admin access when ADMIN_PHONES is missing", () => {
+    expect(resolveRole(OWNER)).toBe("customer");
+    expect(resolveAdmin(OWNER).isAdmin).toBe(false);
   });
 
   it("grants the owner every scope", () => {
+    process.env.ADMIN_PHONES = OWNER;
     const { grants } = resolveAdmin(OWNER);
     expect(grants).toEqual(
       expect.arrayContaining([
