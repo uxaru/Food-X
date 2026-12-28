@@ -1042,8 +1042,8 @@ function PayButton({
           outline: "border-blue-600 bg-white text-blue-700 hover:bg-blue-50",
         }
       : {
-          solid: "border-emerald-600 bg-emerald-600 text-white hover:bg-emerald-700",
-          outline: "border-emerald-600 bg-white text-emerald-700 hover:bg-emerald-50",
+          solid: "border-red-600 bg-red-600 text-white hover:bg-red-700",
+          outline: "border-red-600 bg-white text-red-700 hover:bg-red-50",
         };
   return (
     <button

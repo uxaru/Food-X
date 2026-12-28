@@ -71,7 +71,7 @@ export function ItemAvailability({ menuId, items }: { menuId: string; items: Ite
               </span>
               <span className="flex shrink-0 items-center gap-2">
                 <span
-                  className={`text-xs font-semibold ${available ? "text-emerald-700" : "text-amber-700"}`}
+                  className={`text-xs font-semibold ${available ? "text-red-700" : "text-amber-700"}`}
                 >
                   {available ? "Available" : "Sold out"}
                 </span>

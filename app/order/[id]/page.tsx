@@ -192,7 +192,7 @@ export default async function OrderDetailPage({
       {/* ── Status header — green while the order is alive, red once cancelled ── */}
       <header
         className={`px-6 pb-9 pt-6 text-center text-white ${
-          stage === "canceled" ? "bg-rose-700" : "bg-emerald-800"
+          stage === "canceled" ? "bg-rose-700" : "bg-red-800"
         }`}
       >
         <div className="flex items-center justify-between">
@@ -212,7 +212,7 @@ export default async function OrderDetailPage({
             {stage === "canceled" ? (
               <X className="h-11 w-11 text-rose-600" strokeWidth={3} />
             ) : (
-              <Check className="h-11 w-11 text-emerald-800" strokeWidth={3} />
+              <Check className="h-11 w-11 text-red-800" strokeWidth={3} />
             )}
           </span>
         </div>
@@ -264,12 +264,12 @@ export default async function OrderDetailPage({
         ) : stage === "delivered" ? (
           <Card className="flex items-center gap-4">
             <div className="flex-1">
-              <Kicker className="text-emerald-700">Delivered</Kicker>
+              <Kicker className="text-red-700">Delivered</Kicker>
               <p className="mt-2 text-[15px] font-medium text-neutral-900">
                 Your order has been delivered. Enjoy!
               </p>
             </div>
-            <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-emerald-50 text-2xl ring-1 ring-emerald-100">
+            <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-red-50 text-2xl ring-1 ring-red-100">
               🍱
             </span>
           </Card>
@@ -357,13 +357,13 @@ export default async function OrderDetailPage({
             href={`tel:${CONTACT_PHONE}`}
             className="flex h-[52px] flex-1 items-center justify-center gap-2 rounded-2xl border border-neutral-200 bg-white text-[15px] font-semibold text-neutral-900 transition hover:bg-neutral-50"
           >
-            <Phone className="h-4 w-4 text-emerald-700" strokeWidth={2.2} /> Call kitchen
+            <Phone className="h-4 w-4 text-red-700" strokeWidth={2.2} /> Call kitchen
           </a>
           <Link
             href={`/order/${order.id}/invoice`}
             className="flex h-[52px] flex-1 items-center justify-center gap-2 rounded-2xl border border-neutral-200 bg-white text-[15px] font-semibold text-neutral-900 transition hover:bg-neutral-50"
           >
-            <Download className="h-4 w-4 text-emerald-700" strokeWidth={2.2} /> Invoice
+            <Download className="h-4 w-4 text-red-700" strokeWidth={2.2} /> Invoice
           </Link>
         </div>
       </div>
@@ -413,7 +413,7 @@ function KitchenCard({
   return (
     <Card className="flex items-center gap-4">
       <div className="flex-1">
-        <Kicker className="text-emerald-700">In the kitchen</Kicker>
+        <Kicker className="text-red-700">In the kitchen</Kicker>
         <p className="mt-2 text-[17px] font-semibold leading-snug text-neutral-900">
           {cooking
             ? "Your meals are being cooked now."
@@ -423,7 +423,7 @@ function KitchenCard({
         </p>
       </div>
       {rTime && (
-        <div className="shrink-0 rounded-2xl bg-emerald-800 px-4 py-3.5 text-center text-white">
+        <div className="shrink-0 rounded-2xl bg-red-800 px-4 py-3.5 text-center text-white">
           <div className="text-[23px] font-extrabold leading-none tracking-tight">{rTime}</div>
           <div className="mt-1 text-[11px] font-bold uppercase tracking-[0.1em] text-white/80">
             {rPeriod} ready
@@ -437,9 +437,9 @@ function KitchenCard({
 function DeliveryPartnerCard({ name, phone }: { name: string; phone: string | null }) {
   return (
     <Card>
-      <Kicker className="text-emerald-700">Delivery partner</Kicker>
+      <Kicker className="text-red-700">Delivery partner</Kicker>
       <div className="mt-4 flex items-center gap-3.5">
-        <div className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-emerald-800 text-lg font-bold tracking-wide text-white">
+        <div className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-red-800 text-lg font-bold tracking-wide text-white">
           {initials(name) || "🛵"}
         </div>
         <div className="min-w-0 flex-1">
@@ -450,14 +450,14 @@ function DeliveryPartnerCard({ name, phone }: { name: string; phone: string | nu
       {phone && (
         <a
           href={`tel:${phone}`}
-          className="mt-4 flex h-[52px] items-center justify-center gap-2.5 rounded-2xl bg-emerald-800 text-white transition hover:bg-emerald-900"
+          className="mt-4 flex h-[52px] items-center justify-center gap-2.5 rounded-2xl bg-red-800 text-white transition hover:bg-red-900"
         >
           <Phone className="h-4 w-4" strokeWidth={2.2} />
           <span className="text-[17px] font-bold tracking-wide">{phone}</span>
         </a>
       )}
       <div className="mt-4 flex items-center gap-2.5 border-t border-neutral-100 pt-4">
-        <Check className="h-4 w-4 shrink-0 text-emerald-700" strokeWidth={2.2} />
+        <Check className="h-4 w-4 shrink-0 text-red-700" strokeWidth={2.2} />
         <div className="text-[14px] leading-snug text-neutral-500">
           {name} will bring this order to your address.
         </div>

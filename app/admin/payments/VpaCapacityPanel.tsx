@@ -60,7 +60,7 @@ function VpaRow({
   const overCap = used > limit;
   const nearCap = !overCap && ratio >= 0.95;
 
-  const barColor = overCap ? "bg-rose-500" : nearCap ? "bg-amber-500" : "bg-emerald-600";
+  const barColor = overCap ? "bg-rose-500" : nearCap ? "bg-amber-500" : "bg-red-600";
   const pill = overCap
     ? { text: "Over cap", tone: "bg-rose-100 text-rose-700" }
     : nearCap

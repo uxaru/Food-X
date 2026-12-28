@@ -67,7 +67,7 @@ export function RiderPerformanceTable({
                     <div className="text-xs text-muted-foreground">{r.phone}</div>
                   </td>
                   <td className="px-3 py-3 align-top text-right">{r.assigned}</td>
-                  <td className="px-3 py-3 align-top text-right font-semibold text-emerald-700">
+                  <td className="px-3 py-3 align-top text-right font-semibold text-red-700">
                     {r.delivered}
                   </td>
                   <td className="px-5 py-3 align-top text-right font-semibold">
@@ -80,7 +80,7 @@ export function RiderPerformanceTable({
               <tr>
                 <td className="px-5 py-3">Total</td>
                 <td className="px-3 py-3 text-right">{totals.assigned}</td>
-                <td className="px-3 py-3 text-right text-emerald-700">{totals.delivered}</td>
+                <td className="px-3 py-3 text-right text-red-700">{totals.delivered}</td>
                 <td className="px-5 py-3 text-right">{rupee(totals.collected)}</td>
               </tr>
             </tfoot>

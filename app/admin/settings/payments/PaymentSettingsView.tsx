@@ -134,7 +134,7 @@ export function PaymentSettingsView({
             {limitSaving ? "Saving…" : "Save limit"}
           </Button>
           {limitSavedAt && !limitError && (
-            <span className="text-xs font-medium text-emerald-700">Saved.</span>
+            <span className="text-xs font-medium text-red-700">Saved.</span>
           )}
           {limitError && <span className="text-xs font-medium text-rose-700">{limitError}</span>}
         </form>

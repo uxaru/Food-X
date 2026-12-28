@@ -11,7 +11,7 @@ const config: Config = {
     },
     extend: {
       colors: {
-        // Black primary + green accent (matches the emerald veg dot + ADD
+        // Black primary + red accent (the ADD
         // button used across the customer surfaces). Token names are kept
         // (brand.green / brand.gold / accent.lime) so the legacy class
         // surface across the codebase still resolves; the values are
@@ -20,14 +20,14 @@ const config: Config = {
           green: "#1B1B1B",
           "green-dark": "#000000",
           "green-light": "#3A3A3A",
-          gold: "#059669",
-          "gold-light": "#10B981",
-          cream: "#F1FBF6",
+          gold: "#DC2626",
+          "gold-light": "#EF4444",
+          cream: "#FEF2F2",
         },
         accent: {
-          lime: "#059669",
-          "lime-dark": "#047857",
-          "lime-soft": "#D1FAE5",
+          lime: "#DC2626",
+          "lime-dark": "#B91C1C",
+          "lime-soft": "#FEE2E2",
           ink: "#0A0A0A",
           "ink-soft": "#1A1A1A",
         },
@@ -36,7 +36,7 @@ const config: Config = {
         danger: "#dc2626",
         border: "#e5e7eb",
         input: "#e5e7eb",
-        ring: "#059669",
+        ring: "#DC2626",
         background: "#ffffff",
         foreground: "#111827",
         muted: { DEFAULT: "#f9fafb", foreground: "#6b7280" },

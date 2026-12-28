@@ -13,10 +13,10 @@ export function LiveOrderBar({ order }: { order: OrderTrackingDetail }) {
   const out = order.delivery_status === "out";
 
   const tone = out
-    ? { bg: "bg-emerald-600", icon: Bike, label: "Out for delivery" }
+    ? { bg: "bg-red-600", icon: Bike, label: "Out for delivery" }
     : cooking
-      ? { bg: "bg-emerald-600", icon: ChefHat, label: "Cooking now" }
-      : { bg: "bg-emerald-700", icon: Package, label: "Order confirmed" };
+      ? { bg: "bg-red-600", icon: ChefHat, label: "Cooking now" }
+      : { bg: "bg-red-700", icon: Package, label: "Order confirmed" };
   const Icon = tone.icon;
 
   const eta = formatTime12(order.menu?.pickup_ready_at ?? order.menu?.cutoff_time ?? "");

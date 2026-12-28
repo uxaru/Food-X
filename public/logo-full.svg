@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240"><g transform="translate(10 10) scale(0.43)"><rect width="512" height="512" rx="112" fill="#DC2626"/>
+  <g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M150 235 L362 425" stroke-width="54"/>
+    <path d="M362 235 L150 425" stroke-width="54"/>
+    <path d="M196 128 C160 130 146 96 160 70" stroke-width="22"/>
+    <path d="M316 128 C352 130 366 96 352 70" stroke-width="22"/>
+  </g>
+  <g fill="#fff">
+    <path d="M200 112 Q256 84 312 112 L300 168 Q256 190 212 168 Z"/>
+    <path d="M150 235 m-20 -6 l0 -34 m24 40 l0 -40 m24 52 l0 -42" stroke="#fff" stroke-width="14" stroke-linecap="round" fill="none"/>
+  </g>
+  <g fill="#DC2626"><circle cx="234" cy="140" r="7"/><circle cx="278" cy="140" r="7"/></g></g><text x="250" y="150" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="104" letter-spacing="2" fill="#111">FOOD <tspan fill="#DC2626">X</tspan></text><text x="254" y="196" font-family="Arial,sans-serif" font-weight="700" font-size="22" letter-spacing="6" fill="#6b7280">HOME-COOKED · DELIVERED FRESH</text></svg>

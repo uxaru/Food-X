@@ -46,7 +46,7 @@ export function MenuView({ menu, closed }: { menu: MenuDetail; closed: boolean }
           <div className="flex items-center gap-2">
             <span aria-hidden className="text-base">🌿</span>
             <span className="text-sm font-semibold tracking-tight">Food X</span>
-            <span className="ml-auto inline-flex items-center gap-1 rounded-full bg-emerald-500/20 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-emerald-300">
+            <span className="ml-auto inline-flex items-center gap-1 rounded-full bg-red-500/20 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-red-300">
               <VegDot size={10} dark />
               Pure Veg
             </span>
@@ -230,7 +230,7 @@ export function MenuView({ menu, closed }: { menu: MenuDetail; closed: boolean }
           <div className="mx-auto max-w-md px-4 sm:max-w-2xl md:max-w-3xl md:px-8">
             <Link
               href="/cart"
-              className="flex items-center justify-between rounded-2xl bg-emerald-600 px-5 py-4 text-white shadow-xl shadow-emerald-900/30 ring-1 ring-white/10 transition hover:bg-emerald-700"
+              className="flex items-center justify-between rounded-2xl bg-red-600 px-5 py-4 text-white shadow-xl shadow-red-900/30 ring-1 ring-white/10 transition hover:bg-red-700"
             >
               <span className="text-sm font-semibold sm:text-base">
                 {cartCount} {cartCount === 1 ? "item" : "items"} · {rupee(cartTotal)}
@@ -306,7 +306,7 @@ function AddButton({ disabled, onClick }: { disabled: boolean; onClick: () => vo
       type="button"
       disabled={disabled}
       onClick={onClick}
-      className="h-10 min-w-[88px] rounded-lg border border-emerald-600/40 bg-white px-4 text-sm font-bold uppercase tracking-wide text-emerald-700 shadow-sm transition hover:bg-emerald-50 disabled:opacity-50"
+      className="h-10 min-w-[88px] rounded-lg border border-red-600/40 bg-white px-4 text-sm font-bold uppercase tracking-wide text-red-700 shadow-sm transition hover:bg-red-50 disabled:opacity-50"
     >
       ADD
     </button>
@@ -325,11 +325,11 @@ function Stepper({
   onChange: (v: number) => void;
 }) {
   return (
-    <div className="flex h-10 min-w-[88px] items-center overflow-hidden rounded-lg border border-emerald-600/40 bg-white text-emerald-700 shadow-sm">
+    <div className="flex h-10 min-w-[88px] items-center overflow-hidden rounded-lg border border-red-600/40 bg-white text-red-700 shadow-sm">
       <button
         type="button"
         onClick={onDec}
-        className="grid h-full w-10 place-items-center hover:bg-emerald-50"
+        className="grid h-full w-10 place-items-center hover:bg-red-50"
         aria-label="Decrease"
       >
         <Minus className="h-4 w-4" />
@@ -344,7 +344,7 @@ function Stepper({
       <button
         type="button"
         onClick={onInc}
-        className="grid h-full w-10 place-items-center hover:bg-emerald-50"
+        className="grid h-full w-10 place-items-center hover:bg-red-50"
         aria-label="Increase"
       >
         <Plus className="h-4 w-4" />

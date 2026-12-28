@@ -136,7 +136,7 @@ export function ThermalPrintView({
           <div
             className={
               conn === "connected"
-                ? "rounded-md border border-emerald-300 bg-emerald-50 p-3 text-emerald-900"
+                ? "rounded-md border border-red-300 bg-red-50 p-3 text-red-900"
                 : "rounded-md border border-sky-300 bg-sky-50 p-3 text-sky-900"
             }
           >
@@ -233,7 +233,7 @@ export function ThermalPrintView({
           <div
             className={
               msg.kind === "ok"
-                ? "rounded-md border border-emerald-300 bg-emerald-50 p-3 text-emerald-900"
+                ? "rounded-md border border-red-300 bg-red-50 p-3 text-red-900"
                 : "rounded-md border border-rose-300 bg-rose-50 p-3 text-rose-900"
             }
           >

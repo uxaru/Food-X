@@ -29,7 +29,7 @@ export default async function LoginPage({
 
   return (
     <main className="mx-auto flex min-h-screen max-w-md flex-col px-6 pb-10 pt-12">
-      <div className="rounded-3xl bg-gradient-to-br from-emerald-50 via-green-50 to-emerald-50 p-7 text-center ring-1 ring-emerald-100">
+      <div className="rounded-3xl bg-gradient-to-br from-red-50 via-green-50 to-red-50 p-7 text-center ring-1 ring-red-100">
         <div className="mx-auto grid h-14 w-14 place-items-center rounded-2xl bg-white shadow-sm ring-1 ring-border">
           <img src="/logo.png" alt="Food X" className="h-10 w-10 object-contain" />
         </div>

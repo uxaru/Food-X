@@ -54,8 +54,8 @@ export default async function OutstandingPage() {
 
       {/* Totals */}
       <section className="px-5 sm:px-8">
-        <div className="rounded-2xl bg-emerald-700 p-5 text-white shadow-md shadow-emerald-900/20">
-          <div className="text-[10px] font-bold uppercase tracking-[0.22em] text-emerald-100/90">
+        <div className="rounded-2xl bg-red-700 p-5 text-white shadow-md shadow-red-900/20">
+          <div className="text-[10px] font-bold uppercase tracking-[0.22em] text-red-100/90">
             Remaining to pay
           </div>
           <div className="mt-1 text-4xl font-black tracking-tight tabular-nums">
@@ -63,13 +63,13 @@ export default async function OutstandingPage() {
           </div>
           <div className="mt-3 grid grid-cols-2 gap-3 text-sm">
             <div className="rounded-xl bg-white/10 px-3 py-2">
-              <div className="text-[10px] uppercase tracking-wider text-emerald-100/80">
+              <div className="text-[10px] uppercase tracking-wider text-red-100/80">
                 Total billed
               </div>
               <div className="font-bold tabular-nums">{rupee(tab.totalBilled)}</div>
             </div>
             <div className="rounded-xl bg-white/10 px-3 py-2">
-              <div className="text-[10px] uppercase tracking-wider text-emerald-100/80">
+              <div className="text-[10px] uppercase tracking-wider text-red-100/80">
                 Already paid
               </div>
               <div className="font-bold tabular-nums">{rupee(tab.alreadyPaid)}</div>
@@ -134,7 +134,7 @@ export default async function OutstandingPage() {
                         className={[
                           "mt-0.5 inline-block rounded px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider",
                           o.due <= 0
-                            ? "bg-emerald-100 text-emerald-800"
+                            ? "bg-red-100 text-red-800"
                             : "bg-amber-100 text-amber-800",
                         ].join(" ")}
                       >

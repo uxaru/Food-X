@@ -37,7 +37,7 @@ export default async function ProfilePage() {
       </header>
 
       <section className="px-5 sm:px-8">
-        <div className="rounded-2xl bg-gradient-to-br from-emerald-50 to-green-50 p-5 ring-1 ring-emerald-100">
+        <div className="rounded-2xl bg-gradient-to-br from-red-50 to-green-50 p-5 ring-1 ring-red-100">
           <div className="text-[10px] font-bold uppercase tracking-wider text-brand-gold">
             Signed in
           </div>
@@ -120,8 +120,8 @@ function ProfileRow({
           className={[
             "grid h-9 w-9 place-items-center rounded-full",
             accent
-              ? "bg-emerald-600 text-white"
-              : "bg-emerald-50 text-brand-gold",
+              ? "bg-red-600 text-white"
+              : "bg-red-50 text-brand-gold",
           ].join(" ")}
         >
           <Icon className="h-4 w-4" />
@@ -131,7 +131,7 @@ function ProfileRow({
           <span
             className={[
               "block truncate text-xs",
-              accent ? "font-semibold text-emerald-700" : "text-muted-foreground",
+              accent ? "font-semibold text-red-700" : "text-muted-foreground",
             ].join(" ")}
           >
             {sub}

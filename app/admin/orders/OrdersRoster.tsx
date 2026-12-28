@@ -352,7 +352,7 @@ function HistoryCard({ c }: { c: CampaignSummary }) {
             ) : (
               <>
                 <div className="text-sm font-bold tabular-nums">{rupee(c.gross)}</div>
-                <div className="text-[10px] font-semibold uppercase tracking-wider text-emerald-700">
+                <div className="text-[10px] font-semibold uppercase tracking-wider text-red-700">
                   Cleared
                 </div>
               </>
@@ -384,10 +384,10 @@ function HistoryRow({ c }: { c: CampaignSummary }) {
         ) : (
           <Link
             href={drillHref}
-            className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 hover:underline"
+            className="inline-flex items-center gap-1.5 text-xs font-semibold text-red-700 hover:underline"
           >
             <LinkArrow>
-              <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
+              <span className="h-1.5 w-1.5 rounded-full bg-red-500" />
             </LinkArrow>
             Cleared
           </Link>

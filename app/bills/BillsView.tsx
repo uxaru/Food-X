@@ -58,8 +58,8 @@ export function BillsView({
 
       <section className="px-5 pt-2 sm:px-8">
         {/* Total card */}
-        <div className="rounded-2xl bg-emerald-700 p-5 text-white shadow-md shadow-emerald-900/20">
-          <div className="text-[10px] font-bold uppercase tracking-[0.22em] text-emerald-100/90">
+        <div className="rounded-2xl bg-red-700 p-5 text-white shadow-md shadow-red-900/20">
+          <div className="text-[10px] font-bold uppercase tracking-[0.22em] text-red-100/90">
             Total outstanding
           </div>
           <div className="mt-1 flex items-baseline gap-1 leading-none">
@@ -116,7 +116,7 @@ export function BillsView({
             <button
               type="button"
               onClick={() => setSheetOpen(true)}
-              className="flex w-full items-center justify-between rounded-2xl bg-emerald-600 px-5 py-3.5 text-white shadow-2xl shadow-emerald-900/30 ring-1 ring-white/10 transition hover:bg-emerald-700"
+              className="flex w-full items-center justify-between rounded-2xl bg-red-600 px-5 py-3.5 text-white shadow-2xl shadow-red-900/30 ring-1 ring-white/10 transition hover:bg-red-700"
             >
               <span className="text-sm font-bold">Make payment</span>
               <span className="text-base font-black tabular-nums">{rupee(total)}</span>

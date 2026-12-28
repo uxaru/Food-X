@@ -128,7 +128,7 @@ export function InstallApp({ variant }: { variant: "row" | "drawer" }) {
             disabled={busy}
             className="flex w-full items-center gap-3 px-4 py-4 text-left transition hover:bg-muted/40 disabled:opacity-60"
           >
-            <span className="grid h-9 w-9 place-items-center rounded-full bg-emerald-50 text-brand-gold">
+            <span className="grid h-9 w-9 place-items-center rounded-full bg-red-50 text-brand-gold">
               <Download className="h-4 w-4" />
             </span>
             <span className="min-w-0 flex-1">
@@ -215,7 +215,7 @@ function HelpSheet({ platform, onClose }: { platform: Platform; onClose: () => v
         <ol className="mt-4 space-y-3">
           {steps.map((s, i) => (
             <li key={i} className="flex gap-3">
-              <span className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-emerald-50 text-xs font-bold text-emerald-700">
+              <span className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-red-50 text-xs font-bold text-red-700">
                 {i + 1}
               </span>
               <span className="text-sm text-foreground">{s}</span>

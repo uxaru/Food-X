@@ -216,9 +216,9 @@ export function CartView({
           <section className="px-5 pt-5 lg:px-0 lg:pt-0">
             <Link
               href="/?edit=mode"
-              className="flex items-center gap-3 rounded-2xl border border-border bg-white p-4 transition hover:border-emerald-500/40"
+              className="flex items-center gap-3 rounded-2xl border border-border bg-white p-4 transition hover:border-red-500/40"
             >
-              <div className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-emerald-50 text-emerald-700">
+              <div className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-red-50 text-red-700">
                 {deliveryChoice === "pickup" ? (
                   <ShoppingBag className="h-5 w-5" />
                 ) : (
@@ -381,7 +381,7 @@ export function CartView({
             type="submit"
             form="cart-checkout-form"
             disabled={pending || total == null}
-            className="flex w-full items-center justify-center rounded-2xl bg-emerald-600 px-5 py-3.5 text-sm font-bold uppercase tracking-wide text-white shadow-lg shadow-emerald-900/20 ring-1 ring-white/10 transition hover:bg-emerald-700 disabled:opacity-50 disabled:cursor-not-allowed sm:text-base"
+            className="flex w-full items-center justify-center rounded-2xl bg-red-600 px-5 py-3.5 text-sm font-bold uppercase tracking-wide text-white shadow-lg shadow-red-900/20 ring-1 ring-white/10 transition hover:bg-red-700 disabled:opacity-50 disabled:cursor-not-allowed sm:text-base"
           >
             {pending
               ? editing

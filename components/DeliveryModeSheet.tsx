@@ -152,7 +152,7 @@ export function DeliveryModeSheet({ open, onClose, addresses, signedIn }: Props)
 
           {/* Pickup body */}
           {draftChoice === "pickup" && (
-            <div className="mt-5 rounded-2xl border border-border bg-emerald-50/40 p-4">
+            <div className="mt-5 rounded-2xl border border-border bg-red-50/40 p-4">
               <div className="text-[10px] font-bold uppercase tracking-[0.2em] text-brand-gold">
                 Pickup
               </div>
@@ -209,22 +209,22 @@ export function DeliveryModeSheet({ open, onClose, addresses, signedIn }: Props)
                           <label
                             className={
                               draftAddrId === a.id
-                                ? "flex cursor-pointer items-start gap-3 rounded-xl border-2 border-emerald-600 bg-emerald-50/60 p-3"
-                                : "flex cursor-pointer items-start gap-3 rounded-xl border border-border bg-white p-3 hover:border-emerald-500/40"
+                                ? "flex cursor-pointer items-start gap-3 rounded-xl border-2 border-red-600 bg-red-50/60 p-3"
+                                : "flex cursor-pointer items-start gap-3 rounded-xl border border-border bg-white p-3 hover:border-red-500/40"
                             }
                           >
                             <input
                               type="radio"
                               checked={draftAddrId === a.id}
                               onChange={() => setDraftAddrId(a.id)}
-                              className="mt-1 h-4 w-4 accent-emerald-600"
+                              className="mt-1 h-4 w-4 accent-red-600"
                             />
                             <LabelIcon label={a.label} />
                             <div className="min-w-0 flex-1">
                               <div className="flex items-center gap-2">
                                 <span className="text-sm font-semibold">{a.label}</span>
                                 {a.is_default && (
-                                  <span className="inline-flex items-center gap-0.5 rounded-full bg-emerald-100 px-1.5 py-0.5 text-[9px] font-semibold uppercase tracking-wider text-emerald-700">
+                                  <span className="inline-flex items-center gap-0.5 rounded-full bg-red-100 px-1.5 py-0.5 text-[9px] font-semibold uppercase tracking-wider text-red-700">
                                     <Star className="h-2.5 w-2.5" fill="currentColor" /> Default
                                   </span>
                                 )}
@@ -278,7 +278,7 @@ export function DeliveryModeSheet({ open, onClose, addresses, signedIn }: Props)
             type="button"
             onClick={confirm}
             disabled={!canConfirm}
-            className="flex w-full items-center justify-center rounded-2xl bg-emerald-600 px-5 py-3.5 text-sm font-bold uppercase tracking-wide text-white shadow-lg shadow-emerald-900/20 ring-1 ring-white/10 transition hover:bg-emerald-700 disabled:cursor-not-allowed disabled:opacity-50 sm:text-base"
+            className="flex w-full items-center justify-center rounded-2xl bg-red-600 px-5 py-3.5 text-sm font-bold uppercase tracking-wide text-white shadow-lg shadow-red-900/20 ring-1 ring-white/10 transition hover:bg-red-700 disabled:cursor-not-allowed disabled:opacity-50 sm:text-base"
           >
             {draftChoice === "pickup" ? "Confirm pickup" : "Confirm delivery"}
           </button>
@@ -305,7 +305,7 @@ function ModePill({
       onClick={onClick}
       className={
         active
-          ? "flex items-center justify-center gap-2 rounded-xl bg-white px-3 py-2.5 text-sm font-bold text-emerald-700 shadow-sm ring-1 ring-emerald-200"
+          ? "flex items-center justify-center gap-2 rounded-xl bg-white px-3 py-2.5 text-sm font-bold text-red-700 shadow-sm ring-1 ring-red-200"
           : "flex items-center justify-center gap-2 rounded-xl px-3 py-2.5 text-sm font-semibold text-muted-foreground transition hover:text-foreground"
       }
     >

@@ -29,7 +29,7 @@ export function OrderPlacedOverlay({
     <div
       role="status"
       aria-live="polite"
-      className="fixed inset-0 z-[100] grid place-items-center bg-emerald-600 text-white animate-[fadeIn_0.18s_ease-out]"
+      className="fixed inset-0 z-[100] grid place-items-center bg-red-600 text-white animate-[fadeIn_0.18s_ease-out]"
     >
       <style jsx global>{`
         @keyframes fadeIn {
@@ -52,9 +52,9 @@ export function OrderPlacedOverlay({
             aria-hidden
             className="absolute inset-0 rounded-full bg-white/30 animate-[ringExpand_1.2s_ease-out_forwards]"
           />
-          <div className="relative grid h-28 w-28 place-items-center rounded-full bg-white shadow-2xl shadow-emerald-900/30 animate-[tickPop_0.55s_cubic-bezier(0.34,1.56,0.64,1)_forwards]">
+          <div className="relative grid h-28 w-28 place-items-center rounded-full bg-white shadow-2xl shadow-red-900/30 animate-[tickPop_0.55s_cubic-bezier(0.34,1.56,0.64,1)_forwards]">
             <Check
-              className="h-14 w-14 text-emerald-600"
+              className="h-14 w-14 text-red-600"
               strokeWidth={3}
             />
           </div>

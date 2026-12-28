@@ -517,7 +517,7 @@ function Stat({
     tone === "warn"
       ? "text-amber-700"
       : tone === "ok"
-        ? "text-emerald-700"
+        ? "text-red-700"
         : "text-foreground";
   return (
     <div>
@@ -983,7 +983,7 @@ function RestoreButton({ order }: { order: OrderRow }) {
       type="button"
       onClick={restore}
       disabled={pending}
-      className="inline-flex h-8 items-center gap-1.5 rounded-md border border-emerald-300 bg-emerald-50 px-3 text-xs font-semibold text-emerald-800 hover:bg-emerald-100 disabled:opacity-50"
+      className="inline-flex h-8 items-center gap-1.5 rounded-md border border-red-300 bg-red-50 px-3 text-xs font-semibold text-red-800 hover:bg-red-100 disabled:opacity-50"
     >
       <RotateCcw className="h-3.5 w-3.5" />
       {pending ? "Restoring…" : "Restore"}
@@ -1250,7 +1250,7 @@ function OrderStatusSelect({
 
   const tone =
     order.delivery_status === "delivered"
-      ? "border-emerald-300 bg-emerald-50 text-emerald-900"
+      ? "border-red-300 bg-red-50 text-red-900"
       : order.delivery_status === "out"
         ? "border-amber-300 bg-amber-50 text-amber-900"
         : "border-input bg-white text-foreground";
@@ -1325,7 +1325,7 @@ function PaymentStatusSelect({ order }: { order: OrderRow }) {
   const bucket = paymentBucket(order.payment_status);
   const tone =
     bucket === "paid" || bucket === "handover"
-      ? "border-emerald-300 bg-emerald-50 text-emerald-900"
+      ? "border-red-300 bg-red-50 text-red-900"
       : bucket === "received"
         ? "border-amber-300 bg-amber-50 text-amber-900"
         : "border-input bg-white text-foreground";
@@ -1385,7 +1385,7 @@ function PaymentTypeChip({ order }: { order: OrderRow }) {
   const label = paymentTypeLabel(order);
   const cls =
     label === "UPI"
-      ? "bg-emerald-100 text-emerald-800"
+      ? "bg-red-100 text-red-800"
       : label === "COD"
         ? "bg-amber-100 text-amber-800"
         : "bg-blue-100 text-blue-800";

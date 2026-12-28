@@ -399,7 +399,7 @@ function AccessBadges({ rider }: { rider: Rider }) {
   return (
     <div className="mt-1 flex gap-1">
       {rider.can_pickup && (
-        <span className="rounded bg-emerald-50 px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-emerald-800">
+        <span className="rounded bg-red-50 px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-red-800">
           Pickup
         </span>
       )}

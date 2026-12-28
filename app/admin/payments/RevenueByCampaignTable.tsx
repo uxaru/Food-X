@@ -79,7 +79,7 @@ export function RevenueByCampaignTable({
                     <td className="px-3 py-3 align-top text-right font-semibold">
                       {rupee(r.revenue)}
                     </td>
-                    <td className="px-3 py-3 align-top text-right text-emerald-700">
+                    <td className="px-3 py-3 align-top text-right text-red-700">
                       {rupee(r.collected)}
                     </td>
                     <td
@@ -99,7 +99,7 @@ export function RevenueByCampaignTable({
                   </td>
                   <td className="px-3 py-3 text-right">{totals.orders}</td>
                   <td className="px-3 py-3 text-right">{rupee(totals.revenue)}</td>
-                  <td className="px-3 py-3 text-right text-emerald-700">
+                  <td className="px-3 py-3 text-right text-red-700">
                     {rupee(totals.collected)}
                   </td>
                   <td className="px-5 py-3 text-right text-amber-700">
@@ -130,7 +130,7 @@ export function RevenueByCampaignTable({
                   </div>
                 </div>
                 <div className="mt-2 grid grid-cols-2 gap-2 text-xs tabular-nums">
-                  <div className="rounded-md bg-emerald-50 px-2 py-1 text-emerald-700">
+                  <div className="rounded-md bg-red-50 px-2 py-1 text-red-700">
                     <div className="text-[10px] uppercase tracking-wider">Collected</div>
                     <div className="font-semibold">{rupee(r.collected)}</div>
                   </div>
@@ -154,7 +154,7 @@ export function RevenueByCampaignTable({
                 <span>{rupee(totals.revenue)}</span>
               </div>
               <div className="mt-1 flex items-center justify-between text-xs">
-                <span className="text-emerald-700">
+                <span className="text-red-700">
                   Collected {rupee(totals.collected)}
                 </span>
                 <span className="text-amber-700">

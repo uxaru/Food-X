@@ -90,7 +90,7 @@ export function HomeView({
           <div className="flex items-center gap-1.5 text-xl font-bold leading-tight text-foreground">
             <span className="truncate">{display.label}</span>
             {isPickup && (
-              <span className="rounded-full bg-emerald-100 px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-wider text-emerald-700">
+              <span className="rounded-full bg-red-100 px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-wider text-red-700">
                 Pickup
               </span>
             )}
@@ -142,7 +142,7 @@ function MenuCard({ menu }: { menu: MenuDetail }) {
       <div className="flex items-start gap-4">
         <span
           aria-hidden
-          className="grid h-14 w-14 shrink-0 place-items-center rounded-2xl bg-emerald-50 text-3xl ring-1 ring-emerald-100"
+          className="grid h-14 w-14 shrink-0 place-items-center rounded-2xl bg-red-50 text-3xl ring-1 ring-red-100"
         >
           {MEAL_EMOJI[menu.meal_type] ?? "🍽️"}
         </span>
@@ -174,7 +174,7 @@ function BulkOrderBanner({ phone }: { phone: string }) {
   return (
     <a
       href={`tel:+91${digits}`}
-      className="group relative block overflow-hidden rounded-3xl bg-gradient-to-br from-emerald-700 via-emerald-600 to-emerald-500 p-5 shadow-lg shadow-emerald-900/20 ring-1 ring-emerald-700/40 transition hover:shadow-emerald-900/30 active:scale-[0.99] sm:p-6"
+      className="group relative block overflow-hidden rounded-3xl bg-gradient-to-br from-red-700 via-red-600 to-red-500 p-5 shadow-lg shadow-red-900/20 ring-1 ring-red-700/40 transition hover:shadow-red-900/30 active:scale-[0.99] sm:p-6"
     >
       {/* Decorative sparkles + thali in the background, behind the text */}
       <span aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden">
@@ -203,7 +203,7 @@ function BulkOrderBanner({ phone }: { phone: string }) {
         <p className="mt-2 text-xs font-medium leading-snug text-white/80 sm:text-sm">
           Functions, parties, get-togethers — we cook for the crowd.
         </p>
-        <span className="mt-3 inline-flex items-center gap-1 rounded-full bg-white px-3.5 py-1.5 text-[11px] font-bold uppercase tracking-wider text-emerald-700 shadow-sm transition group-hover:bg-amber-50">
+        <span className="mt-3 inline-flex items-center gap-1 rounded-full bg-white px-3.5 py-1.5 text-[11px] font-bold uppercase tracking-wider text-red-700 shadow-sm transition group-hover:bg-amber-50">
           Contact us
           <ChevronRight className="h-3 w-3" strokeWidth={3} />
         </span>
@@ -230,7 +230,7 @@ export function CartFloater() {
       <div className="mx-auto max-w-md sm:max-w-2xl md:max-w-3xl">
         <Link
           href="/cart"
-          className="flex items-center justify-between rounded-2xl bg-emerald-600 px-5 py-3.5 text-white shadow-2xl shadow-emerald-900/30 ring-1 ring-white/10 transition hover:bg-emerald-700"
+          className="flex items-center justify-between rounded-2xl bg-red-600 px-5 py-3.5 text-white shadow-2xl shadow-red-900/30 ring-1 ring-white/10 transition hover:bg-red-700"
         >
           <span className="min-w-0">
             <span className="block text-sm font-bold">

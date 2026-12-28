@@ -80,7 +80,7 @@ function Kpi({
     tone === "amber"
       ? "text-amber-700"
       : tone === "emerald"
-        ? "text-emerald-700"
+        ? "text-red-700"
         : "text-foreground";
   return (
     <div className="rounded-xl border border-border bg-white p-4">

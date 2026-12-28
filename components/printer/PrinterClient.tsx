@@ -182,7 +182,7 @@ export function PrinterClient() {
         <div
           className={
             msg.kind === "ok"
-              ? "rounded-md border border-emerald-300 bg-emerald-50 p-3 text-sm text-emerald-900"
+              ? "rounded-md border border-red-300 bg-red-50 p-3 text-sm text-red-900"
               : "rounded-md border border-rose-300 bg-rose-50 p-3 text-sm text-rose-900"
           }
         >

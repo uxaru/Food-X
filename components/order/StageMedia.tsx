@@ -55,7 +55,7 @@ export function StageMedia({
   }, [src.kind, src.src]);
 
   return (
-    <div className="relative aspect-video w-full overflow-hidden bg-emerald-100">
+    <div className="relative aspect-video w-full overflow-hidden bg-red-100">
       {!failed && src.kind === "video" && (
         <video
           ref={videoRef}
@@ -97,7 +97,7 @@ function FallbackArt({ stage }: { stage: StageMediaName }) {
         ? "🍽️"
         : "👨‍🍳";
   return (
-    <div className="grid h-full w-full place-items-center bg-gradient-to-br from-emerald-50 via-emerald-100 to-emerald-200">
+    <div className="grid h-full w-full place-items-center bg-gradient-to-br from-red-50 via-red-100 to-red-200">
       <span className="text-7xl">{emoji}</span>
     </div>
   );

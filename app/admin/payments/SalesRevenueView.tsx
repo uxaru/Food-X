@@ -242,7 +242,7 @@ export function SalesRevenueView({
                 <td className="px-4 py-3 text-right">{p.orders}</td>
                 <td className="px-4 py-3 text-right">{p.campaigns}</td>
                 <td className="px-4 py-3 text-right font-semibold">{rupee(p.revenue)}</td>
-                <td className="px-4 py-3 text-right text-emerald-700">
+                <td className="px-4 py-3 text-right text-red-700">
                   {rupee(p.collected)}
                 </td>
                 <td
@@ -288,7 +288,7 @@ function Stat({
     tone === "warn"
       ? "text-amber-700"
       : tone === "ok"
-        ? "text-emerald-700"
+        ? "text-red-700"
         : "text-foreground";
   return (
     <div className="rounded-2xl border border-border bg-white p-4">
